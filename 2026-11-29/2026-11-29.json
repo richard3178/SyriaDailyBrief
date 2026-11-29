@@ -1,0 +1,61 @@
+{
+  "hero_headline": "叙利亚重建与过渡治理同步推进，欧盟收紧合作条件",
+  "daily_overview": "今日候选资讯集中于叙利亚战后重建与过渡治理，科技领域暂无可用条目。财经方面，叙利亚财长与世界银行磋商公共财政管理现代化，伊斯坦布尔论坛聚焦重建与投资前景，大马士革农村商会九个月内会员突破1.5万，显示民营经济登记活跃。时政方面，哈马省安全行动与过渡司法同步推进，流离失所者返乡人数上升但重建进度放缓，欧洲议会通过报告要求对叙合作附加更严格条件与监督。整体看，外部融资与政治条件化正成为重建进程的两大变量。",
+  "tech_briefs": [],
+  "finance_briefs": [
+    {
+      "title": "叙财长与世界银行商讨公共财政管理现代化",
+      "url": "https://sana.sy/en/economic/2362581/",
+      "source": "SANA 经济",
+      "summary": "叙利亚财政部长与世界银行方面就公共财政管理现代化步骤进行讨论，涉及财政制度与治理能力建设，具体方案与时间表尚未披露。",
+      "importance": 7
+    },
+    {
+      "title": "伊斯坦布尔论坛讨论叙利亚重建与投资前景",
+      "url": "https://sana.sy/en/syria/2362545/",
+      "source": "SANA 经济",
+      "summary": "一场在伊斯坦布尔举行的国际论坛就叙利亚重建路径与投资机会展开讨论，聚焦资金渠道与项目对接，尚无具体承诺金额公布。",
+      "importance": 7
+    },
+    {
+      "title": "大马士革农村商会九个月登记逾1.5万会员",
+      "url": "https://sana.sy/en/economic/2362435/",
+      "source": "SANA 经济",
+      "summary": "大马士革农村省商会称九个月内新增登记会员超过1.5万，反映当地商业登记与私营部门活动有所回升，具体行业分布未详。",
+      "importance": 5
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "哈马省安全行动加强 过渡司法同步推进",
+      "url": "https://levant24.com/en/article/hama-security-operations-intensify-amid-transitional-justice-efforts",
+      "source": "Levant24",
+      "summary": "近月哈马省安全行动加密，当局追查涉嫌武装团体成员及被指与旧政权有关人员，同时推进过渡司法程序，行动细节与拘押人数未公开。",
+      "importance": 7
+    },
+    {
+      "title": "流离失所者返乡增多 重建进度滞后",
+      "url": "https://levant24.com/en/article/idp-returns-rise-as-reconstruction-slows",
+      "source": "Levant24",
+      "summary": "数百个叙利亚流离失所家庭持续返回原籍，社区协调机构举办返乡活动；但住房与基础设施修复缓慢，返乡者安置条件仍受制约。",
+      "importance": 7
+    },
+    {
+      "title": "欧洲议会收紧对叙合作条件",
+      "url": "https://levant24.com/en/article/eu-tightens-conditions-on-syria-partnership",
+      "source": "Levant24",
+      "summary": "欧洲议会通过报告，主张对叙利亚采取更具条件性且受密切监督的接触方式，将政治合作与进展相挂钩，并强化评估机制。",
+      "importance": 8
+    }
+  ],
+  "editor_note": "本期信息源集中于叙利亚官方与独立媒体，科技板块暂缺；重建资金与外部政治条件仍是观察主线。",
+  "keywords": [
+    "叙利亚重建",
+    "公共财政管理",
+    "伊斯坦布尔论坛",
+    "过渡司法",
+    "流离失所者返乡",
+    "欧盟对叙政策",
+    "投资前景"
+  ]
+}
