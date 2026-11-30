@@ -1,0 +1,83 @@
+{
+  "hero_headline": "叙利亚重建提速：工业复工、能源转型与欧洲设限",
+  "daily_overview": "11月29日的叙利亚资讯集中在战后重建与外部关系重塑。经济层面，超过3900家工厂复工，过境运输地位回归，议会通过针对前政权受害者的税收法案，法国投资也从协议阶段走向实施考验。能源领域，联合国开发计划署评估认为，到2040年，光伏与风电可满足叙利亚61.4%的电力需求。政治上，欧洲议会把重建援助与政治改革、人权和过渡司法挂钩，叙军方正从义务兵制转向职业化志愿军；以色列袭击一周年后，流离失所者和失踪者问题仍未解决。当日没有独立的科技类条目，能源转型是技术方面唯一值得注意的情况。",
+  "tech_briefs": [
+    {
+      "title": "开发计划署：叙可再生能源可满足六成电力",
+      "url": "https://levant24.com/en/article/undp-renewable-energy-could-supply-over-half-of-syrias-power",
+      "source": "Levant24",
+      "summary": "联合国开发计划署最新评估显示，到2040年，叙利亚可依靠光伏与风电满足61.4%的电力需求，为战后电力短缺提供一条分布式、低成本的替代路径。",
+      "importance": 7
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "逾3900家工厂复工 叙推进工业改革",
+      "url": "https://sana.sy/en/syria/2362835/",
+      "source": "SANA 经济",
+      "summary": "叙利亚政府称已有超过3900家工厂恢复生产，配套工业改革同步推进，重点涉及产能恢复、投资便利化与工业监管调整。",
+      "importance": 9
+    },
+    {
+      "title": "叙利亚重启过境运输 试图重返物流枢纽",
+      "url": "https://sana.sy/en/syria/2362864/",
+      "source": "SANA 经济",
+      "summary": "叙方表示正从孤立走向互联，重新承接区域过境运输，试图恢复其在全球物流通道中的枢纽角色，实际货量与通关效率仍待观察。",
+      "importance": 8
+    },
+    {
+      "title": "叙议会通过涉前政权受害者税收法案",
+      "url": "https://sana.sy/en/syria/2362732/",
+      "source": "SANA 时政",
+      "summary": "叙利亚人民议会通过一项税收法案，适用对象为受前政权影响的群体，具体减免范围、认定标准与执行细则尚未完整公布。",
+      "importance": 7
+    },
+    {
+      "title": "法国对叙投资从协议阶段进入落地考验",
+      "url": "https://sana.sy/en/economic/2362846/",
+      "source": "SANA 经济",
+      "summary": "报道梳理法国企业与叙利亚的合作协议及投资进展，指出签约之后仍面临融资渠道、安全环境和监管执行等实际障碍。",
+      "importance": 6
+    },
+    {
+      "title": "叙民航部门与阿拉伯航空商讨扩大合作",
+      "url": "https://sana.sy/en/economic/2362888/",
+      "source": "SANA 经济",
+      "summary": "叙利亚民航局与阿拉伯航空就扩大合作举行会谈，议题涉及航线网络与航空服务，具体协议内容与时间表未对外披露。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "欧洲议会为对叙新伙伴关系设定条件",
+      "url": "https://syrianobserver.com/foreign-actors/europe-sets-conditions-for-a-new-partnership-with-syria.html",
+      "source": "Syrian Observer",
+      "summary": "欧洲议会将重建援助与深化接触同政治改革、人权和过渡司法挂钩，并称任何制裁松绑都需以相应进展为前提，短期内难以落地。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "叙利亚军队启动重组 转向职业化志愿兵",
+      "url": "https://syrianobserver.com/security/restructuring-the-syrian-army-building-capabilities-through-international-partnerships.html",
+      "source": "Syrian Observer",
+      "summary": "叙军方推进从义务兵制向职业志愿军的转型，并寻求借助国际伙伴关系建设能力，重组范围、编制方案与时间表尚未公开。",
+      "importance": 8
+    },
+    {
+      "title": "袭击一周年 流离失所与失踪者问题未解",
+      "url": "https://levant24.com/en/article/a-year-after-massacre-displaced-and-missing-syrians-remain",
+      "source": "Levant24",
+      "summary": "以色列袭击拜特金一周年后，当地流离失所者与失踪人员的安置和寻踪仍无实质进展，返乡、赔偿与追责问题悬而未决。",
+      "importance": 8
+    }
+  ],
+  "editor_note": "重建叙事的成色取决于资金能否落地与治理是否透明，外部伙伴的条件化支持正成为关键变量。",
+  "keywords": [
+    "叙利亚重建",
+    "工业复工",
+    "能源转型",
+    "欧洲议会",
+    "军队重组",
+    "过境运输",
+    "税收法案"
+  ]
+}
