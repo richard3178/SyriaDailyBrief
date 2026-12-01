@@ -1,0 +1,105 @@
+{
+  "hero_headline": "叙利亚推财产税改、复航与司法追责并行",
+  "daily_overview": "叙利亚战后过渡进入制度实施阶段：人民议会通过财产与税收改革立法，意在纠正前政权时期对私有财产的侵害，工业城市生产与投资回暖，叙中举行高层经贸磋商，埃及与阿联酋方向航线及航空合作同步恢复。技术层面以金融与政务数字化为主线，通信部与世界银行洽谈数字转型，金融科技论坛启动以推动银行业现代化与数字支付。时政方面，前政权战略事务顾问在贝鲁特被捕，军事法庭就苏韦达事件相关案件宣判，人民议会将九项法律草案交付委员会审议，追责与立法两条线同时推进。",
+  "tech_briefs": [
+    {
+      "title": "叙通信部与世界银行磋商数字化转型",
+      "url": "https://sana.sy/en/syria/2363218/",
+      "source": "SANA 时政",
+      "summary": "叙利亚通信部长与世界银行代表讨论数字化转型合作，议题涵盖通信基础设施、政务数字化以及可能的技术与资金支持，叙方希望借外部资源推进重建期的数字基础。",
+      "importance": 6
+    },
+    {
+      "title": "叙启动金融科技论坛推动支付数字化",
+      "url": "https://sana.sy/en/syria/2362968/",
+      "source": "SANA 经济",
+      "summary": "叙利亚举办金融科技论坛，聚焦银行业现代化、数字支付普及与监管框架建设，官方称将借此引入技术合作经验，缓解现金依赖与跨境结算障碍。",
+      "importance": 6
+    },
+    {
+      "title": "叙安全科学大学代表团赴利雅得参会",
+      "url": "https://sana.sy/en/education/2363207/",
+      "source": "SANA 主站",
+      "summary": "叙利亚安全科学大学代表团参加在利雅得举行的 SAIF 2026，会议涉及安全防护领域的技术与装备交流，叙方借此恢复专业领域的国际接触渠道。",
+      "importance": 4
+    },
+    {
+      "title": "叙荷磋商建筑行业标准与质量规范",
+      "url": "https://sana.sy/en/syria/2363244/",
+      "source": "SANA 主站",
+      "summary": "叙利亚与德国机构讨论建筑行业开发与质量标准建设，重点在重建阶段的工程规范、施工监管与技术培训，质量体系被视为吸引投资的前置条件。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "叙议会通过财产与税收改革立法",
+      "url": "https://syrianobserver.com/society/syrian-parliament-approves-landmark-property-and-tax-reforms-to-redress-assad-era-abuses.html",
+      "source": "Syrian Observer",
+      "summary": "叙利亚人民议会通过财产与税收改革法案，旨在纠正前政权时期对私有财产的侵害并修复税制，官方称新税法将为经济复苏提供财政与产权基础。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "叙中举行高层会谈扩大贸易与投资",
+      "url": "https://sana.sy/en/economic/2363250/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与中国举行高层经贸会谈，讨论扩大双边贸易规模、吸引投资与项目合作，叙方寻求在重建阶段引入更多外部资金与市场渠道。",
+      "importance": 8
+    },
+    {
+      "title": "埃及与阿联酋方向航线及航空合作恢复",
+      "url": "https://sana.sy/en/economic/2363333/",
+      "source": "SANA 经济",
+      "summary": "开罗航空定于12月3日开通大马士革—开罗直航，埃及航空将于12月4日、6日复飞大马士革与阿勒颇；叙方同期与阿联酋航空主管部门商谈扩大合作。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙工业城生产回升、投资增加",
+      "url": "https://sana.sy/en/economic/2363231/",
+      "source": "SANA 经济",
+      "summary": "叙利亚工业城市出现生产恢复与投资上升迹象，官方称园区正成为经济复苏与就业的支点，但产能与电力、融资等制约仍待解决。",
+      "importance": 6
+    },
+    {
+      "title": "叙荷探讨农业、粮食安全与水资源合作",
+      "url": "https://syrianobserver.com/society/syria-and-the-netherlands-explore-expanded-cooperation-in-agriculture-and-food-security.html",
+      "source": "Syrian Observer",
+      "summary": "叙利亚农业部长与荷兰官员会谈，讨论在农业、粮食安全、渔业与水资源管理领域扩大合作，双方寻求把合作意向落到具体项目上。（多家报道）",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "前政权战略顾问哈桑在贝鲁特被捕",
+      "url": "https://syrianobserver.com/syrian-actors/bassam-al-hassan-detained-in-beirut-what-we-know-about-assads-former-strategic-affairs-adviser.html",
+      "source": "Syrian Observer",
+      "summary": "叙利亚前政权战略事务顾问巴萨姆·哈桑在贝鲁特被拘留，人权组织指其是总统府与化学武器机构之间的关键联络人，案件引发对追责路径的关注。",
+      "importance": 8
+    },
+    {
+      "title": "叙军事法庭就苏韦达事件两案宣判",
+      "url": "https://sana.sy/en/syria/2363321/",
+      "source": "SANA 主站",
+      "summary": "叙利亚军事法庭对与苏韦达事件相关的两起案件作出判决，官方通报未披露详细刑期与被告身份，事件后续追责仍在推进。",
+      "importance": 7
+    },
+    {
+      "title": "人民议会将九项法律草案交付审议",
+      "url": "https://sana.sy/en/syria/2363310/",
+      "source": "SANA 主站",
+      "summary": "叙利亚人民议会将九项法律草案移交专门委员会审查，草案经修订后将提交全会表决，涉及过渡期立法议程的推进节奏。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "今日信息高度集中于叙利亚重建：制度性立法与航线复航是较硬的信号，但多数条目源自官方媒体或单一来源，独立核实仍待补足。",
+  "keywords": [
+    "叙利亚重建",
+    "财产与税收改革",
+    "叙中经贸",
+    "航线复航",
+    "金融科技",
+    "司法追责",
+    "工业城复苏",
+    "世界银行"
+  ]
+}
