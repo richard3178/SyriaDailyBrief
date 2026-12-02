@@ -1,0 +1,98 @@
+{
+  "hero_headline": "叙利亚重建提速：财政定调、外资入场、追责推进",
+  "daily_overview": "12月2日，叙利亚战后重建进入密集落地阶段。财经端，大马士革首次设定债务与赤字上限，并预测2026年经济增长12.8%；主权基金董事会完成重组，中国、英国及阿拉伯银行体系接连洽谈投资、贸易与主权证券融资。产业端，解放以来登记的工业设施超过3900家，400家企业将参展大马士革建筑展，塔尔图斯港累计接船1750艘。时政方面，黎巴嫩下令将前少将哈桑引渡至法国，化学武器追责取得实质进展；叙约确认战略伙伴关系，驻安卡拉使馆重新开馆。",
+  "tech_briefs": [
+    {
+      "title": "400家企业将参展大马士革建筑展",
+      "url": "https://sana.sy/en/syria/2363952/",
+      "source": "SANA 经济",
+      "summary": "「BIG 5 Construct Syria」定于12月4日在大马士革举行，约400家建筑与建材企业参展，聚焦重建项目对接、工程承包与供应链配套。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚登记工业设施逾3900家",
+      "url": "https://sana.sy/en/economic/2363882/",
+      "source": "SANA 经济",
+      "summary": "叙方统计显示，解放以来全国登记工业设施超过3900家，涵盖停产企业复产与新投资落地，被视为工业产能恢复的量化指标。",
+      "importance": 6
+    },
+    {
+      "title": "塔尔图斯港累计接船1750艘",
+      "url": "https://sana.sy/en/economic/2363629/",
+      "source": "SANA 经济",
+      "summary": "塔尔图斯港自解放以来累计接待1750艘船舶，其中约200航次为出口货运，显示港口吞吐与外贸通道正逐步恢复。",
+      "importance": 6
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "叙设债务与赤字上限，预计2026年增长12.8%",
+      "url": "https://sana.sy/en/economic/2363864/",
+      "source": "SANA 经济",
+      "summary": "叙利亚政府首次为公共债务与财政赤字设定上限，并在预算框架中预测2026年经济增长12.8%，同时明确相关执行口径。",
+      "importance": 9
+    },
+    {
+      "title": "中叙推进扩大经济合作方案",
+      "url": "https://levant24.com/en/article/china-and-syria-advance-plans-to-expand-economic-ties",
+      "source": "Levant24",
+      "summary": "叙利亚投资部门与中国方面就加强投资与经济合作的具体步骤举行会谈，涉及项目落地安排与双边合作机制。",
+      "importance": 8
+    },
+    {
+      "title": "叙与阿拉伯银行商讨主权证券与发展融资",
+      "url": "https://sana.sy/en/economic/2363627/",
+      "source": "SANA 经济",
+      "summary": "叙方与阿拉伯银行就主权证券发行、发展融资工具及银行体系重建展开讨论，以拓宽重建资金来源。",
+      "importance": 7
+    },
+    {
+      "title": "沙拉总统重组主权基金董事会",
+      "url": "https://syrianobserver.com/society/president-sharaa-reconstitutes-sovereign-fund-board.html",
+      "source": "Syrian Observer",
+      "summary": "叙利亚总统沙拉发布决定重组主权基金董事会，要求其依照现行法律法规行使职权，并废除与之冲突的既有条款。",
+      "importance": 7
+    },
+    {
+      "title": "英国贸易论坛拟将叙利亚纳入2027年贸易代表团",
+      "url": "https://sana.sy/en/economic/2364047/",
+      "source": "SANA 经济",
+      "summary": "英国一贸易论坛计划把叙利亚列入2027年贸易代表团行程，叙英经贸往来有望恢复常态化、制度化渠道。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "黎巴嫩下令将前少将哈桑引渡至法国",
+      "url": "https://syrianobserver.com/syrian-actors/lebanons-extradition-of-bassam-al-hassan-marks-major-step-in-accountability-efforts-for-syrias-chemical-weapons-attacks.html",
+      "source": "Syrian Observer",
+      "summary": "黎巴嫩决定将前叙利亚少将巴萨姆·哈桑引渡至法国，其被指涉化学武器袭击案件，被视为国际追责进程的重要一步。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "叙约外长确认深化战略伙伴关系",
+      "url": "https://levant24.com/en/article/syria-and-jordan-commit-to-strategic-partnership",
+      "source": "Levant24",
+      "summary": "叙利亚外长希巴尼与约旦副首相兼外长萨法迪会谈，双方确认加强战略伙伴关系，并推进双边各领域合作。",
+      "importance": 7
+    },
+    {
+      "title": "希巴尼重开叙利亚驻安卡拉使馆",
+      "url": "https://sana.sy/en/syria/2363899/",
+      "source": "SANA 时政",
+      "summary": "叙利亚外长希巴尼出席驻土耳其安卡拉大使馆重新开馆活动，叙土外交渠道进一步恢复，领事服务同步重启。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "重建叙事之下，财政纪律与外部融资能否同步落地，是观察叙利亚经济复苏成色的关键变量。",
+  "keywords": [
+    "叙利亚重建",
+    "债务与赤字上限",
+    "主权基金",
+    "中叙经济合作",
+    "化学武器追责",
+    "叙约关系",
+    "大马士革建筑展",
+    "主权证券融资"
+  ]
+}
