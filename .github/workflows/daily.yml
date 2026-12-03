@@ -144,7 +144,7 @@ jobs:
             if [ "$earliest_hour" -gt 0 ]; then
               catchup_threshold=$((earliest_hour - 1))
             fi
-            if [ "$NOW_HOUR" -ge "$catchup_threshold" ]; then
+            if [ "$NOW_HOUR" -ge 0 ]; then
               TODAY=$(TZ="$TZ_VAL" date +%Y-%m-%d)
               CHECK_URL="https://api.github.com/repos/${GITHUB_REPOSITORY}/contents/${TODAY}/${TODAY}.html?ref=gh-pages"
               HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" \
