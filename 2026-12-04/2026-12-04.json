@@ -1,0 +1,76 @@
+{
+  "hero_headline": "IMF预计叙经济增速超10%，美国放行对叙军售",
+  "daily_overview": "本日候选资讯集中于叙利亚，科技领域暂无独立新增条目。财经上，IMF与叙财政部复盘财政经济改革，并预计2026年叙经济增速超10%；叙石油公司与道达尔能源洽谈勘探开发，再保险公司NASCO RE重返叙市场，政府同步推进农业与皮革出口合作。时政上，美国认定叙可接收美制国防装备与服务，被视为华盛顿对叙军事关系的重大调整；叙外长谢巴尼接连为驻罗马、安卡拉使馆揭牌，填补近15年外交空白；法国从黎巴嫩接收阿萨德前顾问哈桑。制裁松动与外交复常同步推进，安全与制度重建仍是主要变量。",
+  "tech_briefs": [],
+  "finance_briefs": [
+    {
+      "title": "IMF预计叙利亚2026年经济增长超10%",
+      "url": "https://sana.sy/en/economic/2364189/",
+      "source": "SANA 经济",
+      "summary": "IMF代表团与叙财政部评估财政与经济改革进展，认为叙经济复苏正逐步站稳，预计2026年经济增速可达10%或更高。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "叙石油公司与道达尔能源磋商勘探与开发",
+      "url": "https://sana.sy/en/economic/2364104/",
+      "source": "SANA 经济",
+      "summary": "叙利亚石油公司与道达尔能源就勘探区块和现有油田开发进行磋商，涉及技术与投资安排，具体条款尚未公布。",
+      "importance": 7
+    },
+    {
+      "title": "NASCO RE重返叙利亚再保险市场",
+      "url": "https://sana.sy/en/economic/2364175/",
+      "source": "SANA 经济",
+      "summary": "再保险公司NASCO RE宣布回归叙市场并计划扩大再保险服务；叙政府同期表示希望吸引国际再保机构，补充本地承保能力。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚推动皮革出口对接阿拉伯工业合作",
+      "url": "https://sana.sy/en/syria/2364233/",
+      "source": "SANA 经济",
+      "summary": "叙方与阿拉伯工业合作机制对接，寻求扩大皮革及制品出口，重点涉及加工标准、产能建设与外部市场准入。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚寻求荷兰技术升级农业部门",
+      "url": "https://sana.sy/en/syria/2364230/",
+      "source": "SANA 时政",
+      "summary": "叙方与荷兰方面接洽，希望引入温室种植、灌溉与农产品加工技术，以提升农业产出与出口能力，合作框架仍待敲定。",
+      "importance": 5
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "美国认定叙利亚可接收美制国防装备与服务",
+      "url": "https://levant24.com/en/article/us-clears-syria-for-defense-sales-and-services",
+      "source": "Levant24",
+      "summary": "美方认定叙具备接收美制国防物资与服务的资格，美国特使巴拉克拉称此举有助叙打击极端组织，标志华盛顿对叙军事关系转向。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "叙外长接连为驻罗马、安卡拉使馆揭牌",
+      "url": "https://sana.sy/en/politics/2364318/",
+      "source": "SANA 主站",
+      "summary": "谢巴尼先后为叙驻安卡拉与罗马使馆揭牌，结束近15年外交空白，并在罗马会见意大利外长、走访当地叙利亚侨民。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "法国从黎巴嫩接收阿萨德前顾问哈桑",
+      "url": "https://syrianobserver.com/syrian-actors/france-takes-custody-of-assads-former-adviser-bassam-al-hassan-from-lebanon.html",
+      "source": "Syrian Observer",
+      "summary": "阿萨德时期顾问巴萨姆·哈桑由黎巴嫩移交法国羁押，其自2008年起担任顾问至2024年政权更迭，法方未公布具体指控。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "当日信源几乎全部来自叙利亚本地与周边媒体，视角相对单一；科技条目空缺，建议将经济预期与安全局势变化对照阅读。",
+  "keywords": [
+    "叙利亚",
+    "IMF",
+    "经济复苏",
+    "再保险",
+    "道达尔能源",
+    "美叙关系",
+    "使馆复馆",
+    "阿萨德旧部"
+  ]
+}
