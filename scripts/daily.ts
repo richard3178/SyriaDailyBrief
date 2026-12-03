@@ -45,6 +45,7 @@ const CHINA_SYRIA_KEYWORDS = {
     "合作", "往来", "会谈", "会晤", "访问", "协议", "协定", "贸易", "投资",
     "交流", "代表团", "大使", "使馆", "双边", "共建", "援助", "人文", "文化",
     "奖学金", "留学", "文物",
+    syria: ["syria", "syrian", "damascus", "叙利亚", "大马士革"],
   ],
 };
 // ══ 新增结束 ══
@@ -426,7 +427,8 @@ async function main() {
     const hit =
       CHINA_SYRIA_KEYWORDS.strong.some((k) => hay.includes(k)) ||
       (CHINA_SYRIA_KEYWORDS.china.some((k) => hay.includes(k)) &&
-        CHINA_SYRIA_KEYWORDS.coop.some((k) => hay.includes(k)));
+       CHINA_SYRIA_KEYWORDS.syria.some((k) => hay.includes(k)) &&
+       CHINA_SYRIA_KEYWORDS.coop.some((k) => hay.includes(k)));
     if (hit) {
       chinaUrls.add(a.url);
       a.category = "finance";
