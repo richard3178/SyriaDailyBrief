@@ -29,8 +29,8 @@
       "publishedAt": "2026-12-01T21:00:21.000Z",
       "category": "finance",
       "source": "Syrian Observer",
-      "subcategory": "news",
-      "summary": "叙利亚总统沙拉改组主权基金董事会，规定该董事会依现行法律法规行使职权，并废止相冲突的条款，要求相关部门执行。"
+      "subcategory": "investment",
+      "summary": "叙利亚总统沙拉阿重组主权基金董事会。该董事会将依据现行法律法规行使权力与职责，相关冲突条款被废止，有关部门被要求执行新规定。"
     },
     {
       "sourceId": "syrian-observer",
@@ -50,7 +50,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "news",
-      "summary": "英国一家贸易论坛计划将叙利亚纳入其2027年的贸易代表团安排，具体行程与规模尚未公布。"
+      "summary": "英国贸易论坛计划将叙利亚纳入其2027年贸易代表团行程，叙方有望借此拓展对外经贸往来。"
     },
     {
       "sourceId": "sana-economy",
@@ -60,7 +60,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "investment",
-      "summary": "叙利亚将于12月4日在大马士革举办「BIG 5 Construct Syria」建筑展，约400家企业报名参展。"
+      "summary": "据叙利亚国家通讯社报道，「BIG 5 Construct Syria」建筑展将于12月4日在大马士革举行，预计有400家企业参展。"
     },
     {
       "sourceId": "sana-economy",
@@ -70,7 +70,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "investment",
-      "summary": "叙利亚官方统计显示，自「解放」以来该国登记在册的工业设施已超过3900家。"
+      "summary": "叙利亚方面称，自「解放」以来该国已录得超过3900处工业设施，反映工业生产活动的恢复情况。"
     },
     {
       "sourceId": "sana-economy",
@@ -80,7 +80,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "news",
-      "summary": "叙利亚设定债务与财政赤字上限，并预测2026年经济增长率为12.8%。"
+      "summary": "叙利亚设定债务与赤字上限，并预测2026年经济增长率达12.8%。"
     },
     {
       "sourceId": "sana-economy",
@@ -90,7 +90,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "news",
-      "summary": "叙利亚市场黄金价格维持稳定，报道未披露具体报价与变动幅度。"
+      "summary": "叙利亚国内市场金价维持稳定，未出现明显波动。"
     },
     {
       "sourceId": "sana-economy",
@@ -100,7 +100,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "news",
-      "summary": "叙利亚塔尔图斯港自「解放」以来累计接收1750艘船舶，其中包括200批出口货运。"
+      "summary": "叙利亚塔尔图斯港自「解放」以来共接收1750艘船舶，其中包括200批出口货运。"
     },
     {
       "sourceId": "sana-economy",
@@ -110,7 +110,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "news",
-      "summary": "叙利亚与阿拉伯银行就主权证券及发展融资进行讨论，具体方案与金额未披露。"
+      "summary": "叙利亚与阿拉伯银行就主权证券及发展融资进行讨论，涉及债务工具与项目资金安排。"
     },
     {
       "sourceId": "sana-economy",
@@ -120,7 +120,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "news",
-      "summary": "叙利亚在贝鲁特论坛上介绍公共财政重建设想，重点关注财政体系修复与资金安排。"
+      "summary": "叙利亚在贝鲁特论坛上介绍其公共财政重建构想，阐述财政整顿与资源筹措思路。"
     },
     {
       "sourceId": "sana-economy",
@@ -130,7 +130,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "investment",
-      "summary": "叙利亚在「新乌兹别克斯坦」论坛上探讨与乌方的合作伙伴关系及投资机会。"
+      "summary": "叙利亚在「新乌兹别克斯坦」论坛上探讨合作伙伴关系与投资机会，寻求拓展对外经济合作渠道。"
     },
     {
       "sourceId": "levant24",
@@ -141,7 +141,7 @@
       "category": "politics",
       "source": "Levant24",
       "subcategory": "world",
-      "summary": "叙利亚外长希巴尼与约旦副首相兼外长萨法迪举行会晤，双方表示致力于加强两国战略伙伴关系。"
+      "summary": "叙利亚外长希巴尼与约旦副首相兼外长萨法迪会晤，双方确认致力于加强两国战略伙伴关系。"
     },
     {
       "sourceId": "levant24",
@@ -152,7 +152,7 @@
       "category": "politics",
       "source": "Levant24",
       "subcategory": "world",
-      "summary": "叙利亚安全部门称挫败大马士革农村省赛义达宰纳卜地区的一起破坏图谋，逮捕两名嫌疑人并缴获爆炸物，消息于12月1日公布。"
+      "summary": "12月1日，叙利亚安全部队称在大马士革郊区赛义达宰纳卜地区挫败一起破坏图谋，逮捕两人并缴获爆炸物。"
     },
     {
       "sourceId": "levant24",
@@ -163,7 +163,7 @@
       "category": "politics",
       "source": "Levant24",
       "subcategory": "world",
-      "summary": "叙利亚内政部长哈塔卜在伊德利卜会议上介绍内政部扩编与改革工作，包括加强安全审查和推进法律现代化。"
+      "summary": "叙利亚内政部长哈塔卜在伊德利卜会议上介绍内政部扩编与改革工作，包括强化安全审查和推动法律现代化。"
     },
     {
       "sourceId": "levant24",
@@ -184,7 +184,7 @@
       "category": "finance",
       "source": "Levant24",
       "subcategory": "china-syria",
-      "summary": "据叙利亚投资局消息，叙利亚与中国就加强投资与经济合作的具体举措进行讨论，双方推进扩大经济联系的方案。相关消息于2026年11月30日发自大马士革，内容经社交媒体发布。"
+      "summary": "据叙利亚投资局发布的消息，叙利亚与中国就加强投资与经济合作的具体举措展开讨论，双方推进扩大经济联系的计划。消息发布于2026年11月30日，地点为大马士革。"
     },
     {
       "sourceId": "levant24",
@@ -204,7 +204,17 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "叙利亚在中断15年后重新加入国际伊斯兰教法学院（国际伊斯兰教法学会），恢复在该机构中的席位。"
+      "summary": "叙利亚在中断15年后重返国际伊斯兰教法学院，恢复其在该机构的成员资格。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Syrians in Türkiye raise residency, passport and education concerns with al-Shaibani",
+      "url": "https://sana.sy/en/syria/2364050/",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "在土耳其的叙利亚侨民向叙利亚外长希巴尼提出居留身份、护照办理与子女教育等关切。"
     },
     {
       "sourceId": "sana-en",
@@ -224,7 +234,7 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "叙利亚人民议会通过了适用于其议员的行为准则。"
+      "summary": "叙利亚人民议会通过针对其议员的行为准则。"
     },
     {
       "sourceId": "sana-en",
@@ -234,7 +244,7 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "叙利亚边防部队挫败一起芬乃他林（Captagon）走私企图，缴获38.6万粒药片。"
+      "summary": "叙利亚边防人员挫败一起芬乃他林（Captagon）走私企图，缴获38.6万粒药片。"
     },
     {
       "sourceId": "sana-en",
@@ -244,7 +254,7 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "叙利亚驻安卡拉大使馆重新开馆，叙外长希巴尼在此期间与旅居当地的叙利亚侨民会面。"
+      "summary": "叙利亚驻安卡拉大使馆重新开馆，叙外长在此期间会见当地叙利亚侨民。"
     },
     {
       "sourceId": "sana-en",
@@ -254,37 +264,37 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "叙利亚外长希巴尼表示，重开驻安卡拉大使馆标志着叙利亚重返地区舞台。"
+      "summary": "叙利亚外长希巴尼表示，重开驻安卡拉大使馆标志着叙利亚重返地区事务。"
     },
     {
       "sourceId": "sana-en",
+      "title": "Lebanon extradites Assad adviser to France over Ghouta attacks",
+      "url": "https://sana.sy/en/politics/2364070/",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "黎巴嫩将一名阿萨德政权顾问引渡至法国，该案涉及叙利亚古塔地区发生的袭击事件。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Syria welcomes Trump’s decision on eligibility for U.S. military assistance",
+      "url": "https://sana.sy/en/syria/2364058/",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world",
+      "summary": "叙利亚对美国总统特朗普有关叙利亚获得美国军事援助资格的决定表示欢迎。"
+    },
+    {
+      "sourceId": "sana-syria",
       "title": "145 operations yield large drug seizures across Syria in November",
       "url": "https://sana.sy/en/syria/2363970/",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "category": "politics",
-      "source": "SANA 主站",
-      "subcategory": "world",
-      "summary": "叙利亚11月共开展145次行动，在全国范围内缴获大量毒品。"
-    },
-    {
-      "sourceId": "sana-en",
-      "title": "Syria and UK discuss closer ties and reopening British Embassy in Damascus",
-      "url": "https://sana.sy/en/politics/2363987/",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "category": "politics",
-      "source": "SANA 主站",
-      "subcategory": "world",
-      "summary": "叙利亚与英国就加强双边关系以及重开英国驻大马士革大使馆事宜进行讨论。"
-    },
-    {
-      "sourceId": "sana-syria",
-      "title": "Syrians in Türkiye raise residency, passport and education concerns with al-Shaibani",
-      "url": "https://sana.sy/en/syria/2364050/",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "category": "politics",
       "source": "SANA 时政",
       "subcategory": "world",
-      "summary": "旅居土耳其的叙利亚人向叙外长希巴尼提出居留、护照和教育等方面的关切。"
+      "summary": "11月叙利亚各地开展145次行动，查获大量毒品。"
     },
     {
       "sourceId": "sana-syria",
@@ -304,7 +314,7 @@
       "category": "politics",
       "source": "SANA 时政",
       "subcategory": "world",
-      "summary": "叙利亚外长希巴尼为叙利亚驻土耳其首都安卡拉的大使馆重新开馆。"
+      "summary": "叙利亚外长希巴尼为叙利亚驻安卡拉大使馆重新开馆。"
     },
     {
       "sourceId": "sana-syria",
@@ -313,18 +323,7 @@
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "category": "politics",
       "source": "SANA 时政",
-      "subcategory": "world",
-      "summary": "叙利亚就阿联酋第55个联邦日向阿联酋表示祝贺，并祝愿其进一步繁荣。"
-    },
-    {
-      "sourceId": "sana-syria",
-      "title": "Quneitra inspections target olive oil quality and environmental compliance",
-      "url": "https://sana.sy/en/syria/2363853/",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "category": "finance",
-      "source": "SANA 时政",
-      "subcategory": "news",
-      "summary": "叙利亚库奈特拉省开展橄榄油质量与环境合规检查，重点核查橄榄油品质及环保要求落实情况。"
+      "subcategory": "world"
     }
   ]
 }
