@@ -3,6 +3,39 @@
   "articles": [
     {
       "sourceId": "syrian-observer",
+      "title": "Government Hails Economic Recovery, but Many Syrians Are Still Waiting to Feel It",
+      "url": "https://syrianobserver.com/society/government-hails-economic-recovery-but-many-syrians-are-still-waiting-to-feel-it.html",
+      "excerpt": "Minister Barniyeh said the 2027 state budget would be eight times larger than total spending recorded in 2024. The post Government Hails Economic Recovery, but Many Syrians Are Still Waiting to Feel It first appeared on The Syrian Observer.",
+      "publishedAt": "2026-12-03T21:01:56.000Z",
+      "category": "finance",
+      "source": "Syrian Observer",
+      "subcategory": "news",
+      "summary": "叙利亚政府高调宣称经济正在复苏，巴尔尼耶部长表示2027年国家预算规模将是2024年全年总支出的八倍。但报道指出，许多叙利亚民众尚未切实感受到经济改善，生活压力依旧。"
+    },
+    {
+      "sourceId": "syrian-observer",
+      "title": "Syrian Naval Commander and Three Senior Officers Killed in Saudi Arabia Amid Conflicting Accounts",
+      "url": "https://syrianobserver.com/syrian-actors/syrian-naval-commander-and-three-senior-officers-killed-in-saudi-arabia-amid-conflicting-accounts.html",
+      "excerpt": "Damascus and Riyadh reaffirm their commitment to military cooperation and launch a joint investigation as reports suggest a possible Houthi strike on a military facility in the kingdom. The post Syrian Naval Commander and Three Senior Officers Killed in Saudi Arabia Amid Conflicting Accounts first a",
+      "publishedAt": "2026-12-03T21:01:28.000Z",
+      "category": "politics",
+      "source": "Syrian Observer",
+      "subcategory": "world",
+      "summary": "叙利亚海军指挥官及三名高级军官在沙特身亡，大马士革与利雅得重申军事合作承诺并启动联合调查；有报道称可能是胡塞武装袭击沙特境内一处军事设施所致，各方说法不一。"
+    },
+    {
+      "sourceId": "syrian-observer",
+      "title": "Shortage of Judges Puts Syria’s Courts Under Strain as Case Backlog Grows",
+      "url": "https://syrianobserver.com/society/shortage-of-judges-puts-syrias-courts-under-strain-as-case-backlog-grows.html",
+      "excerpt": "Two years after the fall of Bashar al-Assad’s regime, Syria’s courts continue to grapple with an acute shortage of judges. The post Shortage of Judges Puts Syria’s Courts Under Strain as Case Backlog Grows first appeared on The Syrian Observer.",
+      "publishedAt": "2026-12-03T21:00:19.000Z",
+      "category": "politics",
+      "source": "Syrian Observer",
+      "subcategory": "world",
+      "summary": "巴沙尔·阿萨德政权倒台两年后，叙利亚法院仍严重缺乏法官，案件积压不断增加，司法系统承压。"
+    },
+    {
+      "sourceId": "syrian-observer",
       "title": "After Ankara, Shibani Heads to Rome for Inauguration of Syrian Embassy",
       "url": "https://syrianobserver.com/syrian-actors/after-ankara-shibani-heads-to-rome-for-inauguration-of-syrian-embassy.html",
       "excerpt": "Syrian Foreign Minister Asaad al-Shibani is visiting Italy today, Thursday, to reopen the Syrian Embassy building in the capital, Rome, and to hold bilateral talks with Italian Foreign Minister Antonio Tajani. The post After Ankara, Shibani Heads to Rome for Inauguration of Syrian Embassy first appe",
@@ -40,7 +73,7 @@
       "category": "politics",
       "source": "Syria Direct",
       "subcategory": "world",
-      "summary": "意大利驻叙利亚大使拉瓦尼昂接受采访，谈及意大利扩大在大马士革的外交存在、叙经济重建、政治包容、制裁问题，以及推动叙利亚在多年孤立后重新连接欧洲。"
+      "summary": "意大利驻叙利亚大使拉瓦尼安表示，重建叙利亚不止于解除制裁，还涉及经济重建、政治包容以及叙利亚与欧洲关系的恢复。"
     },
     {
       "sourceId": "sana-economy",
@@ -50,7 +83,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "news",
-      "summary": "叙利亚本地市场金价下跌200叙利亚镑，约合1.49美元。"
+      "summary": "据叙利亚官方通讯社SANA报道，叙利亚本地市场金价下跌200叙利亚镑，约合1.49美元。"
     },
     {
       "sourceId": "sana-economy",
@@ -60,7 +93,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "news",
-      "summary": "叙利亚寻求通过阿拉伯国家间的工业合作，扩大皮革产品出口。"
+      "summary": "叙利亚寻求通过阿拉伯国家间的工业合作，扩大皮革产品出口规模。"
     },
     {
       "sourceId": "sana-economy",
@@ -70,7 +103,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "news",
-      "summary": "国际货币基金组织（IMF）预计，叙利亚经济2026年将增长10%或以上。"
+      "summary": "国际货币基金组织（IMF）预计，叙利亚经济在2026年将增长10%或以上。"
     },
     {
       "sourceId": "sana-economy",
@@ -80,7 +113,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "investment",
-      "summary": "据叙利亚国家通讯社报道，再保险公司 NASCO RE 重返叙利亚市场，并计划扩大其再保险服务范围。"
+      "summary": "叙利亚再保险公司（NASCO RE）重返叙利亚市场，并寻求扩大再保险服务范围。"
     },
     {
       "sourceId": "sana-economy",
@@ -90,7 +123,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "investment",
-      "summary": "叙利亚正寻求吸引国际再保险公司进入本国市场，以推动保险业发展。"
+      "summary": "叙利亚寻求吸引国际再保险公司进入，以推动本国保险业发展。"
     },
     {
       "sourceId": "sana-economy",
@@ -100,7 +133,7 @@
       "category": "finance",
       "source": "SANA 经济",
       "subcategory": "investment",
-      "summary": "叙利亚石油公司与道达尔能源（TotalEnergies）就油气勘探与油田开发事宜举行讨论。"
+      "summary": "叙利亚石油公司与道达尔能源（TotalEnergies）就油气勘探及油田开发举行磋商。"
     },
     {
       "sourceId": "levant24",
@@ -111,7 +144,7 @@
       "category": "finance",
       "source": "Levant24",
       "subcategory": "news",
-      "summary": "国际货币基金组织（IMF）表示，叙利亚经济复苏态势正在形成。叙财政部长穆罕默德·巴尔尼耶在大马士革与IMF团队会面，审议财政与经济改革进展。"
+      "summary": "国际货币基金组织（IMF）表示，叙利亚经济复苏正在逐步站稳。叙财政部长穆罕默德·巴尔尼耶在大马士革会见IMF团队，双方审议财政与经济改革进展，会议时间为2026年11月11日。"
     },
     {
       "sourceId": "levant24",
@@ -122,7 +155,7 @@
       "category": "politics",
       "source": "Levant24",
       "subcategory": "world",
-      "summary": "美国认定叙利亚有资格获得美国国防物资与国防服务，此举被视为华盛顿与大马士革军事关系的重大转变，叙方未来可望采购美制装备及相关服务。"
+      "summary": "美国认定叙利亚有资格获得美制国防物资与国防服务，被视为华盛顿与大马士革军事关系的重大转变。"
     },
     {
       "sourceId": "levant24",
@@ -133,7 +166,17 @@
       "category": "politics",
       "source": "Levant24",
       "subcategory": "world",
-      "summary": "叙利亚11月2日正式重开驻土耳其首都安卡拉的大使馆，结束近15年的外交空白，并补全其领事网络，被视为叙土关系进入新阶段。"
+      "summary": "叙利亚于11月2日正式重开驻土耳其首都安卡拉的大使馆，结束近15年的外交空白，并完善其领事网络布局。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Syria : Liberation Day celebrations suspended in mourning for martyred officers",
+      "url": "https://sana.sy/en/syria/2364349/",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚为悼念牺牲军官，暂停解放日庆祝活动。"
     },
     {
       "sourceId": "sana-en",
@@ -143,7 +186,7 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "叙利亚国防部发表声明，悼念在沙特阿拉伯一军事训练项目中殉职的四名军官。"
+      "summary": "叙利亚国防部悼念四名在沙特阿拉伯军事训练项目中殉职的军官。"
     },
     {
       "sourceId": "sana-en",
@@ -153,7 +196,7 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "叙利亚驻罗马大使馆开馆后，希巴尼会见了在意大利的叙利亚侨民社区代表。"
+      "summary": "叙利亚外长希巴尼在罗马大使馆开馆后，会见当地的叙利亚侨民。"
     },
     {
       "sourceId": "sana-en",
@@ -173,7 +216,7 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "叙利亚人民议会悼念在沙特阿拉伯殉职的四名叙利亚军队军官。"
+      "summary": "叙利亚人民议会对四名在沙特阿拉伯殉职的叙利亚军队军官表示哀悼。"
     },
     {
       "sourceId": "sana-en",
@@ -183,7 +226,7 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "希巴尼为叙利亚驻意大利罗马大使馆揭幕，标志叙方在欧洲的外交存在进一步恢复。"
+      "summary": "叙利亚外长希巴尼为叙利亚驻意大利罗马大使馆揭幕。"
     },
     {
       "sourceId": "sana-en",
@@ -193,17 +236,7 @@
       "category": "politics",
       "source": "SANA 主站",
       "subcategory": "world",
-      "summary": "阿拉伯联盟就沙特阿拉伯发生的军事训练事故向叙利亚表示哀悼。"
-    },
-    {
-      "sourceId": "sana-en",
-      "title": "Tartous students mark second Liberation Day anniversary with performances",
-      "url": "https://sana.sy/en/syria/2364289/",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "category": "politics",
-      "source": "SANA 主站",
-      "subcategory": "world",
-      "summary": "塔尔图斯学生举行文艺表演，纪念第二个「解放日」周年。"
+      "summary": "阿拉伯国家联盟就沙特阿拉伯发生的军事训练事故向叙利亚表示哀悼。"
     },
     {
       "sourceId": "sana-en",
@@ -227,13 +260,22 @@
     },
     {
       "sourceId": "sana-syria",
-      "title": "Syria : Liberation Day celebrations suspended in mourning for martyred officers",
-      "url": "https://sana.sy/en/syria/2364349/",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "title": "Al-Shaibani: Embassy opening marks a key step in Syria’s diplomatic return",
+      "url": "https://sana.sy/en/syria/2364352/",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
       "category": "politics",
       "source": "SANA 时政",
       "subcategory": "world",
-      "summary": "因多名军官殉职，叙利亚宣布暂停「解放日」庆祝活动，以示哀悼。"
+      "summary": "叙利亚外长希巴尼表示，驻外使馆重新开馆是叙利亚重返外交舞台的关键一步。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Tartous students mark second Liberation Day anniversary with performances",
+      "url": "https://sana.sy/en/syria/2364289/",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world"
     },
     {
       "sourceId": "sana-syria",
@@ -242,8 +284,7 @@
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "category": "politics",
       "source": "SANA 时政",
-      "subcategory": "world",
-      "summary": "叙利亚2026年森林火灾情况显示，过火面积较此前减半，应急响应时间缩短至9.5分钟。"
+      "subcategory": "world"
     },
     {
       "sourceId": "sana-syria",
@@ -253,22 +294,12 @@
       "category": "finance",
       "source": "SANA 时政",
       "subcategory": "investment",
-      "summary": "叙利亚寻求引进荷兰的专业技术与经验，用于推动本国农业部门现代化。"
+      "summary": "叙利亚寻求引进荷兰技术与专业经验，用于推动本国农业部门现代化。"
     },
     {
       "sourceId": "sana-syria",
       "title": "Syria mourns officers martyred in Saudi Arabia training incident",
       "url": "https://sana.sy/en/syria/2364217/",
-      "publishedAt": "2026-12-03T00:00:00.000Z",
-      "category": "politics",
-      "source": "SANA 时政",
-      "subcategory": "world",
-      "summary": "叙利亚悼念在沙特阿拉伯训练事故中殉职的军官。"
-    },
-    {
-      "sourceId": "sana-syria",
-      "title": "Syrian interior ministry delegation attends UN meetings on crime and drugs in Vienna",
-      "url": "https://sana.sy/en/syria/2364213/",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "category": "politics",
       "source": "SANA 时政",

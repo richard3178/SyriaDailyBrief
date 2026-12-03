@@ -1,76 +1,98 @@
 {
-  "hero_headline": "IMF预计叙经济增速超10%，美国放行对叙军售",
-  "daily_overview": "本日候选资讯集中于叙利亚，科技领域暂无独立新增条目。财经上，IMF与叙财政部复盘财政经济改革，并预计2026年叙经济增速超10%；叙石油公司与道达尔能源洽谈勘探开发，再保险公司NASCO RE重返叙市场，政府同步推进农业与皮革出口合作。时政上，美国认定叙可接收美制国防装备与服务，被视为华盛顿对叙军事关系的重大调整；叙外长谢巴尼接连为驻罗马、安卡拉使馆揭牌，填补近15年外交空白；法国从黎巴嫩接收阿萨德前顾问哈桑。制裁松动与外交复常同步推进，安全与制度重建仍是主要变量。",
-  "tech_briefs": [],
-  "finance_briefs": [
+  "hero_headline": "IMF看高叙利亚增速，美方开放防务销售",
+  "daily_overview": "12月3日叙利亚相关消息释放三类信号。经济上，IMF评估后认为叙复苏态势初步确立，预计2026年增速可达10%以上；叙财政部长称2027年预算将达2024年支出八倍，但民众感受仍滞后。产业上，叙石油公司与道达尔能源洽谈勘探与老油田增产，再保险机构NASCO RE重返市场，皮革业寻求阿拉伯国家产能协作。安全外交上，四名叙军官在沙特训练中身亡，两国启动联合调查；美方认定叙可采购美制防务装备；叙驻罗马使馆复馆。森林火灾过火面积同比减半、响应时间缩至9.5分钟，反映应急能力改善。",
+  "tech_briefs": [
     {
-      "title": "IMF预计叙利亚2026年经济增长超10%",
-      "url": "https://sana.sy/en/economic/2364189/",
-      "source": "SANA 经济",
-      "summary": "IMF代表团与叙财政部评估财政与经济改革进展，认为叙经济复苏正逐步站稳，预计2026年经济增速可达10%或更高。（多家报道）",
-      "importance": 9
-    },
-    {
-      "title": "叙石油公司与道达尔能源磋商勘探与开发",
-      "url": "https://sana.sy/en/economic/2364104/",
-      "source": "SANA 经济",
-      "summary": "叙利亚石油公司与道达尔能源就勘探区块和现有油田开发进行磋商，涉及技术与投资安排，具体条款尚未公布。",
-      "importance": 7
-    },
-    {
-      "title": "NASCO RE重返叙利亚再保险市场",
-      "url": "https://sana.sy/en/economic/2364175/",
-      "source": "SANA 经济",
-      "summary": "再保险公司NASCO RE宣布回归叙市场并计划扩大再保险服务；叙政府同期表示希望吸引国际再保机构，补充本地承保能力。",
-      "importance": 6
-    },
-    {
-      "title": "叙利亚推动皮革出口对接阿拉伯工业合作",
-      "url": "https://sana.sy/en/syria/2364233/",
-      "source": "SANA 经济",
-      "summary": "叙方与阿拉伯工业合作机制对接，寻求扩大皮革及制品出口，重点涉及加工标准、产能建设与外部市场准入。",
+      "title": "叙森林火灾过火面积减半，响应缩至9.5分钟",
+      "url": "https://sana.sy/en/syria/2364267/",
+      "source": "SANA 时政",
+      "summary": "叙方通报2026年森林火灾情况：过火面积较上年减少约一半，平均响应时间降至9.5分钟，反映监测预警与消防调度等应急处置环节有所改善。",
       "importance": 5
     },
     {
       "title": "叙利亚寻求荷兰技术升级农业部门",
       "url": "https://sana.sy/en/syria/2364230/",
       "source": "SANA 时政",
-      "summary": "叙方与荷兰方面接洽，希望引入温室种植、灌溉与农产品加工技术，以提升农业产出与出口能力，合作框架仍待敲定。",
+      "summary": "叙农业部门与荷兰方面接洽，希望引入温室种植、节水灌溉和农产品加工等技术，以缓解干旱与设备老化造成的产量压力，具体合作形式尚未披露。",
+      "importance": 4
+    },
+    {
+      "title": "叙石油公司与道达尔能源洽谈勘探开发",
+      "url": "https://sana.sy/en/economic/2364104/",
+      "source": "SANA 经济",
+      "summary": "双方就陆上与海上区块勘探、老油田提高采收率及伴生气利用等技术方案磋商，旨在扭转多年战乱导致的产能下滑，合同条款与投资规模尚未公布。",
+      "importance": 6
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "IMF认定叙利亚复苏态势初步确立",
+      "url": "https://sana.sy/en/economic/2364189/",
+      "source": "SANA 经济",
+      "summary": "IMF代表团评估叙财政与经济改革进展后认为复苏正在站稳，并预计2026年经济增速可达10%或更高；叙方表示将继续推进税制与汇率改革。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "叙2027年预算规模将达2024年八倍",
+      "url": "https://syrianobserver.com/society/government-hails-economic-recovery-but-many-syrians-are-still-waiting-to-feel-it.html",
+      "source": "Syrian Observer",
+      "summary": "叙财政部长巴尼亚称2027年国家预算总额约为2024年实际支出的八倍，重点投向重建与公共服务；报道同时指出多数居民尚未感受到收入与就业改善。",
+      "importance": 7
+    },
+    {
+      "title": "再保险机构NASCO RE重返叙利亚市场",
+      "url": "https://sana.sy/en/economic/2364175/",
+      "source": "SANA 经济",
+      "summary": "NASCO RE恢复在叙业务并计划扩大再保险服务，叙方同时推动吸引国际再保险公司入驻，以提升承保能力与风险分散水平。（多家报道）",
       "importance": 5
+    },
+    {
+      "title": "叙皮革业借阿拉伯工业合作扩大出口",
+      "url": "https://sana.sy/en/syria/2364233/",
+      "source": "SANA 经济",
+      "summary": "叙方与阿拉伯国家工业机构对接，计划通过原料供应、制革工艺和订单渠道合作扩大皮革制品出口；该行业此前受冲突与电力短缺影响，产能明显下滑。",
+      "importance": 4
+    },
+    {
+      "title": "叙本地市场金价单日下跌200叙镑",
+      "url": "https://sana.sy/en/economic/2364264/",
+      "source": "SANA 经济",
+      "summary": "据叙官方通讯社报道，当地市场黄金价格每克下跌200叙利亚镑，约合1.49美元，为本轮报价调整中的一次回落。",
+      "importance": 3
     }
   ],
   "politics_briefs": [
     {
-      "title": "美国认定叙利亚可接收美制国防装备与服务",
-      "url": "https://levant24.com/en/article/us-clears-syria-for-defense-sales-and-services",
-      "source": "Levant24",
-      "summary": "美方认定叙具备接收美制国防物资与服务的资格，美国特使巴拉克拉称此举有助叙打击极端组织，标志华盛顿对叙军事关系转向。（多家报道）",
+      "title": "叙海军司令等四名军官在沙特身亡",
+      "url": "https://syrianobserver.com/syrian-actors/syrian-naval-commander-and-three-senior-officers-killed-in-saudi-arabia-amid-conflicting-accounts.html",
+      "source": "Syrian Observer",
+      "summary": "叙海军司令与三名高级军官在沙特一处军事设施身亡，各方说法不一；大马士革与利雅得重申军事合作并启动联合调查，叙方为此暂停解放日庆祝活动。（多家报道）",
       "importance": 9
     },
     {
-      "title": "叙外长接连为驻罗马、安卡拉使馆揭牌",
-      "url": "https://sana.sy/en/politics/2364318/",
-      "source": "SANA 主站",
-      "summary": "谢巴尼先后为叙驻安卡拉与罗马使馆揭牌，结束近15年外交空白，并在罗马会见意大利外长、走访当地叙利亚侨民。（多家报道）",
-      "importance": 7
+      "title": "美国同意向叙利亚开放防务销售",
+      "url": "https://levant24.com/en/article/us-clears-syria-for-defense-sales-and-services",
+      "source": "Levant24",
+      "summary": "美方认定叙具备接收美国防务装备与服务的资格，标志华盛顿对叙军事关系出现实质调整；美特使巴拉克称此举有助于叙方打击极端组织。（多家报道）",
+      "importance": 8
     },
     {
-      "title": "法国从黎巴嫩接收阿萨德前顾问哈桑",
-      "url": "https://syrianobserver.com/syrian-actors/france-takes-custody-of-assads-former-adviser-bassam-al-hassan-from-lebanon.html",
-      "source": "Syrian Observer",
-      "summary": "阿萨德时期顾问巴萨姆·哈桑由黎巴嫩移交法国羁押，其自2008年起担任顾问至2024年政权更迭，法方未公布具体指控。",
+      "title": "叙驻安卡拉与罗马使馆相继复馆",
+      "url": "https://levant24.com/en/article/opening-syrian-embassy-in-ankara-signals-new-diplomatic-era",
+      "source": "Levant24",
+      "summary": "叙驻土耳其使馆在中断近15年后于11月2日重开，外长希巴尼随后赴罗马为叙驻意使馆揭幕并会见当地侨民，叙方称这是外交回归的重要一步。（多家报道）",
       "importance": 7
     }
   ],
-  "editor_note": "当日信源几乎全部来自叙利亚本地与周边媒体，视角相对单一；科技条目空缺，建议将经济预期与安全局势变化对照阅读。",
+  "editor_note": "复苏数据与民生感受之间仍有落差，防务与外交层面的突破能否转化为实际投资信心，是观察叙利亚后续走势的关键。",
   "keywords": [
     "叙利亚",
     "IMF",
     "经济复苏",
+    "防务合作",
     "再保险",
-    "道达尔能源",
-    "美叙关系",
+    "油田开发",
     "使馆复馆",
-    "阿萨德旧部"
+    "2027年预算"
   ]
 }
