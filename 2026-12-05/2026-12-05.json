@@ -1,0 +1,90 @@
+{
+  "hero_headline": "叙利亚获美国军事援助，联大138票重申戈兰主权",
+  "daily_overview": "12月4日叙利亚消息面围绕重建与外交展开。财经上，大型建筑展「BIG 5」在大马士革开幕、400家企业参展，美方称本国企业正评估叙投资机会，央行欢迎IMF评估并重申货币与银行改革；埃及航空停飞15年后复飞大马士革，叙航客机首次降落杜塞尔多夫。科技与基础设施方面，叙方与国际原子能机构商讨加速技术合作，能源部与世界银行审议应急电力项目，高教部门称科研创新是发展支柱。时政上，联大以138票重申叙对戈兰主权，叙将获美国军事援助，多名军官在沙特训练事故中身亡引多国致哀。",
+  "tech_briefs": [
+    {
+      "title": "叙高教部门称科研创新是发展关键支柱",
+      "url": "https://sana.sy/en/syria/2364548/",
+      "source": "SANA 时政",
+      "summary": "叙利亚高教与科研部长哈拉比在巴林举行的一场会议上表示，科学研究与创新是发展的关键支柱，并呼吁阿拉伯国家加强科研合作与成果转化。",
+      "importance": 4
+    },
+    {
+      "title": "叙利亚与国际原子能机构商讨加速技术合作",
+      "url": "https://sana.sy/en/syria/2364545/",
+      "source": "SANA 时政",
+      "summary": "叙方与国际原子能机构代表团讨论加快现有技术合作项目执行，涉及核技术和平利用、医疗与农业应用及人员培训，双方同意提升项目落地效率。",
+      "importance": 5
+    },
+    {
+      "title": "能源部与世界银行审议应急电力项目进展",
+      "url": "https://sana.sy/en/syria/2364553/",
+      "source": "SANA 经济",
+      "summary": "叙利亚能源部与世界银行举行会议，审议应急电力项目的执行进度与资金安排，重点涉及电站修复、输电线路恢复与供电能力提升。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "大马士革建筑展BIG 5开幕，400家企业参展",
+      "url": "https://sana.sy/en/economic/2364580/",
+      "source": "SANA 经济",
+      "summary": "「BIG 5 Construct Syria」建筑展在大马士革开幕，约400家本地与外国企业参展，涵盖建材、工程承包与设备制造，主办方称展会将为重建项目对接提供平台。",
+      "importance": 6
+    },
+    {
+      "title": "美方称美国企业正关注叙利亚投资机会",
+      "url": "https://sana.sy/en/investment/2364426/",
+      "source": "SANA 投资",
+      "summary": "美方官员威尔逊表示，多家美国企业正在评估叙利亚市场投资机会，并支持移除贸易与投资壁垒，关注领域涉及能源、建筑与消费品。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚央行欢迎IMF评估，重申货币与银行改革",
+      "url": "https://sana.sy/en/economic/2364578/",
+      "source": "SANA 经济",
+      "summary": "叙利亚中央银行对国际货币基金组织代表团的评估结论表示欢迎，称将继续推进货币政策与银行体系改革，包括汇率稳定、监管框架与支付系统重建。",
+      "importance": 7
+    },
+    {
+      "title": "埃及航空复飞大马士革，叙航首降杜塞尔多夫",
+      "url": "https://sana.sy/en/economic/2364446/",
+      "source": "SANA 经济",
+      "summary": "停飞约15年后，埃及航空航班抵达大马士革国际机场；同日，叙利亚航空客机首次降落德国杜塞尔多夫机场，标志叙对外航空联系进一步恢复。（多家报道）",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "联大138票通过决议重申叙利亚对戈兰主权",
+      "url": "https://levant24.com/en/article/un-vote-shows-growing-support-for-golan-sovereignty",
+      "source": "Levant24",
+      "summary": "联合国大会通过决议，重申叙利亚对被以色列占领的戈兰高地拥有主权，表决获138票赞成、7票反对，另有若干国家弃权，相关立场支持面有所扩大。",
+      "importance": 8
+    },
+    {
+      "title": "叙利亚将获得美国军事援助",
+      "url": "https://syrianobserver.com/youtube/syria-to-receive-us-military-assistance.html",
+      "source": "Syrian Observer",
+      "summary": "据叙利亚观察家报道，美方决定向叙利亚提供军事援助，具体规模与交付方式尚未公布，此举被视为双边安全关系调整的信号。",
+      "importance": 8
+    },
+    {
+      "title": "叙军官在沙特联合训练中身亡，多国致哀",
+      "url": "https://levant24.com/en/article/syrian-officers-die-in-saudi-training-incident",
+      "source": "Levant24",
+      "summary": "四名叙利亚军官在沙特举行的联合军事合作训练中因事故身亡，其中包括海军与海岸防御部队司令；索马里、阿联酋及旅美叙侨团体先后致哀。（多家报道）",
+      "importance": 7
+    }
+  ],
+  "editor_note": "本次信源以叙利亚官方通稿为主，投资意向与复航消息偏乐观，实际落地进度仍待第三方数据交叉验证。",
+  "keywords": [
+    "叙利亚重建",
+    "戈兰高地",
+    "IMF评估",
+    "大马士革复航",
+    "美国军事援助",
+    "应急电力项目",
+    "BIG 5 建筑展"
+  ]
+}
