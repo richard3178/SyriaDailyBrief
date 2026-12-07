@@ -1,0 +1,98 @@
+{
+  "hero_headline": "叙利亚多哈论坛引资，电网互联与货币改革同步推进",
+  "daily_overview": "12 月 6 日，叙利亚重建在多条线同步推进。经济与外交层面，叙方借多哈论坛主打「投资机会」叙事，把机构建设与民生改善列为下一阶段重点，并与加拿大、英国举行场边接触；货币改革与重返全球银行体系进入推进阶段，伊拉克则筹划经叙、土的新输油管道。基建与技术合作成为焦点：叙土 500 兆瓦电网互联项目启用，乌克兰技术组抵叙评估幼发拉底河大坝水电机组，世界土壤日呼吁以科学手段修复农田。安全与人权议题仍存张力：德国研究质疑以色列在库奈特拉喷洒除草剂或涉战争罪，叙内政部通报 11 月行动并查获大批芬乃他林。",
+  "tech_briefs": [
+    {
+      "title": "叙利亚与土耳其启用 500 兆瓦电网互联",
+      "url": "https://sana.sy/en/investment/2365108/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与土耳其正式启用 500 兆瓦电力互联工程，叙方称该项目可提升供电能力、支撑战后恢复；两国此前已就电网对接进行多轮技术磋商。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "乌克兰技术组抵叙评估幼发拉底河大坝",
+      "url": "https://levant24.com/en/article/ukrainian-team-arrives-to-assess-euphrates-dams",
+      "source": "Levant24",
+      "summary": "乌克兰技术代表团抵达叙利亚，评估幼发拉底河各水电站大坝的技术状况，为水电机组修复作准备；修复时间表与资金来源尚未公布。",
+      "importance": 7
+    },
+    {
+      "title": "世界土壤日聚焦科学修复农地",
+      "url": "https://sana.sy/en/syria/2365193/",
+      "source": "SANA 时政",
+      "summary": "世界土壤日活动强调以科学方法恢复退化农业用地，叙方提出把土壤改良与粮食安全、抗旱能力结合，相关试点方案仍待落地。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚藏红花研究获初步结果",
+      "url": "https://sana.sy/en/economic/2365177/",
+      "source": "SANA 经济",
+      "summary": "叙方研究显示本地藏红花在品质与产量上具备出口潜力，正评估对接全球市场；商业化种植规模与收购价格仍是主要不确定因素。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "叙方在多哈论坛推介投资与机构建设",
+      "url": "https://syrianobserver.com/syrian-actors/sharaa-at-doha-forum-2026-institution-building-and-improving-living-standards-at-the-heart-of-syrias-next-phase.html",
+      "source": "Syrian Observer",
+      "summary": "沙拉阿在多哈论坛 2026 表示，机构建设与改善民生是叙利亚下一阶段核心，并称叙地处东西方贸易走廊、本身即重大投资机会；叙代表团同期在多哈寻求投资与影响力。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "叙利亚推进货币改革并重启全球银行通道",
+      "url": "https://sana.sy/en/economic/2365319/",
+      "source": "SANA 经济",
+      "summary": "叙方推进货币与金融体系改革，着手恢复与全球银行体系的连接，涉及支付结算与代理行关系重建，具体时间表未披露。",
+      "importance": 8
+    },
+    {
+      "title": "伊拉克拟增产石油并新建经叙土管道",
+      "url": "https://sana.sy/en/economic/2365426/",
+      "source": "SANA 经济",
+      "summary": "伊拉克计划提高石油出口量，并研究经叙利亚、土耳其的新建输油管道方案，以分散出口路径依赖；项目仍处规划阶段，运力与投资未定。",
+      "importance": 7
+    },
+    {
+      "title": "大五建筑展叙专场聚焦重建方案",
+      "url": "https://sana.sy/en/economic/2365054/",
+      "source": "SANA 经济",
+      "summary": "叙利亚企业在大五建筑展叙利亚专场展示重建施工与建材解决方案，覆盖住宅、基础设施等门类，展会成为承包商与供应商的对接渠道。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "德国研究质疑以军在库奈特拉喷洒除草剂",
+      "url": "https://syrianobserver.com/foreign-actors/do-israels-herbicide-spraying-operations-in-quneitra-amount-to-a-war-crime.html",
+      "source": "Syrian Observer",
+      "summary": "一份德国研究论文审视以色列沿 55 公里边境地带空中喷洒含草甘膦除草剂的国际法后果，讨论其是否构成战争罪；以方未就此公开回应。",
+      "importance": 8
+    },
+    {
+      "title": "叙方在多哈与加拿大、英国官员接触",
+      "url": "https://sana.sy/en/politics/2365453/",
+      "source": "SANA 经济",
+      "summary": "多哈论坛期间，叙利亚与加拿大讨论双边关系与恢复支持，叙外交部官员同期会见英国国务大臣，议题涉及制裁与重建合作。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙内政部通报 11 月安全行动",
+      "url": "https://levant24.com/en/article/interior-ministry-reports-november-security-operations",
+      "source": "Levant24",
+      "summary": "叙内政部通报 11 月安全行动成果，称在多轮行动中打击走私与极端组织网络；同期叙方在黎巴嫩边境查获 36.2 万粒芬乃他林并逮捕 3 名嫌疑人。（多家报道）",
+      "importance": 7
+    }
+  ],
+  "editor_note": "重建叙事已从政治宣示转入电网、货币、口岸等具体工程，成效取决于资金落地与安全形势，短期内难以量化。",
+  "keywords": [
+    "叙利亚重建",
+    "多哈论坛",
+    "电网互联",
+    "货币改革",
+    "幼发拉底河大坝",
+    "石油管道",
+    "芬乃他林",
+    "库奈特拉"
+  ]
+}
