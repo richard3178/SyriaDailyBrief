@@ -1,0 +1,97 @@
+{
+  "hero_headline": "叙利亚「解放」两周年：重建提速与外部合作并行",
+  "daily_overview": "叙利亚「解放」两周年之际，战后重建成为当日主线。基础设施方面，阿勒颇接入土叙500兆瓦电力联网、供电目标提升至每日20小时，德拉省首座心血管专科医院开工，BIG 5 建筑展吸引阿拉伯企业关注重建项目。经济方面，小麦产量同比增长292%、大麦增长1766%，央行行长在多哈论坛阐述货币与银行改革，主权基金扩大资产组合，但未披露估值；官方亦承认复苏尚未转化为家庭收入增长。外交方面，叙沙军事协定聚焦防务能力重建，叙方强调不为伊朗军事干预后果埋单，土耳其重申全领域支持。",
+  "tech_briefs": [
+    {
+      "title": "阿勒颇接入土叙500兆瓦联网，供电目标每日20小时",
+      "url": "https://levant24.com/en/article/aleppo-targets-20-hours-of-electricity-after-turkish-power-link",
+      "source": "Levant24",
+      "summary": "叙利亚与土耳其500兆瓦电力互联项目在阿勒颇投产，当地供电目标提升至每日20小时；项目在「解放」两周年之际落成，是叙电网恢复的首个大型跨境电力工程。",
+      "importance": 8
+    },
+    {
+      "title": "BIG 5 建筑展闭幕，阿拉伯企业关注叙重建",
+      "url": "https://sana.sy/en/economic/2365512/",
+      "source": "SANA 经济",
+      "summary": "BIG 5 Construct Syria 建筑展闭幕，多场分论坛讨论叙建筑与重建行业前景，主办方称下届展会已有较强参展意向，成为承包商与建材商进入叙市场的对接平台。",
+      "importance": 6
+    },
+    {
+      "title": "德拉省首座心血管专科医院开工建设",
+      "url": "https://levant24.com/en/article/construction-begins-on-cardiac-hospital-in-daraa",
+      "source": "Levant24",
+      "summary": "叙利亚南部德拉省动工建设当地首座综合性心血管专科医院，填补南部地区心脏专科诊疗空白，属于重建阶段医疗基础设施补短板项目。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "叙小麦产量增292%，大麦增1766%",
+      "url": "https://sana.sy/en/economic/2365738/",
+      "source": "SANA 经济",
+      "summary": "叙利亚小麦产量同比增长292%，大麦产量增长1766%，官方将增产归因于种植面积恢复与农业支持措施，但未披露具体产量吨数。",
+      "importance": 7
+    },
+    {
+      "title": "叙央行行长在多哈论坛阐述货币与银行改革",
+      "url": "https://levant24.com/en/article/syrias-cbs-charts-reform-path-at-doha-forum",
+      "source": "Levant24",
+      "summary": "叙利亚央行行长拉斯兰在多哈论坛介绍货币与银行业改革路径，重点涉及汇率稳定、银行体系修复与支付结算重建，并寻求外部合作支持。",
+      "importance": 7
+    },
+    {
+      "title": "叙推三方运输路线图，拟恢复欧亚过境枢纽",
+      "url": "https://sana.sy/en/economic/2365872/",
+      "source": "SANA 经济",
+      "summary": "叙交通部长表示正通过三方运输路线图恢复连接欧洲与海湾的历史过境枢纽地位，配套推进口岸、公路与物流设施改造，以过境收入支撑重建。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙主权基金扩大重建资产组合，估值未披露",
+      "url": "https://levant24.com/en/article/syrias-sovereign-fund-expands-amid-ongoing-asset-value-estimations",
+      "source": "Levant24",
+      "summary": "叙利亚主权基金2026年末加快扩张重建资产组合，但尚未公布资产总估值，其资产规模、治理结构与透明度仍受外界关注。",
+      "importance": 6
+    },
+    {
+      "title": "叙经济复苏尚未转化为家庭收入增长",
+      "url": "https://sana.sy/en/economic/2365736/",
+      "source": "SANA 经济",
+      "summary": "报道指出，尽管宏观指标回暖，叙经济复苏尚未带动家庭收入明显改善，就业不足与物价压力仍是居民主要感受。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "叙沙签署军事协定，聚焦重建防务能力",
+      "url": "https://sana.sy/en/politics/2365923/",
+      "source": "SANA 主站",
+      "summary": "叙利亚与沙特军事协定以重建叙防务能力、训练与装备合作为重点，被视为叙地区安全关系重组的一环。",
+      "importance": 8
+    },
+    {
+      "title": "叙方称不让民众承担伊朗军事干预后果",
+      "url": "https://sana.sy/en/politics/2365886/",
+      "source": "SANA 主站",
+      "summary": "叙利亚方面表示拒绝让本国民众承担伊朗军事干预造成的后果，强调国家主权与独立决策，相关表态涉及叙伊关系后续处理。",
+      "importance": 7
+    },
+    {
+      "title": "「解放」两周年：庆祝活动与过渡前景评估",
+      "url": "https://sana.sy/en/syria/2365892/",
+      "source": "SANA 主站",
+      "summary": "大马士革等地举行「解放」两周年庆祝活动；同期分析认为叙外交与安全进展同国内治理挑战并存，2027年或成过渡关键节点。（多家报道）",
+      "importance": 7
+    }
+  ],
+  "editor_note": "当日信源高度集中于叙利亚重建，全球科技议题缺位；供电与粮食数据亮眼，但收入未见改善，重建成效仍待分配环节检验。",
+  "keywords": [
+    "叙利亚重建",
+    "多哈论坛",
+    "土叙电力联网",
+    "小麦增产",
+    "主权基金",
+    "叙沙军事合作",
+    "解放两周年"
+  ]
+}
