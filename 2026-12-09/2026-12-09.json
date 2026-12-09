@@ -1,0 +1,54 @@
+{
+  "hero_headline": "叙利亚政权更迭两周年：重建起步与外交试探并行",
+  "daily_overview": "12月8日为叙利亚政权更迭两周年，大马士革举行纪念活动并获多国致贺，沙拉赴约旦出席「战争中保护平民」国际会议，会见约旦国王与巴勒斯坦总统，叙以接触亦传出谨慎乐观信号。经济层面，华盛顿研究所呼吁美方在制裁缓解之外推动银行改革、反腐与法治重建以吸引外资；哈马水泥厂3号线停产两年后复产，被视为工业重启的风向标。技术领域本批候选源以叙本地媒体为主，无技术类条目入选。",
+  "tech_briefs": [],
+  "finance_briefs": [
+    {
+      "title": "智库吁美在制裁缓解外推动叙银行改革",
+      "url": "https://syrianobserver.com/foreign-actors/washington-institute-urges-us-to-move-beyond-sanctions-relief-in-syria.html",
+      "source": "Syrian Observer",
+      "summary": "华盛顿研究所认为，叙利亚仅靠制裁缓解难以吸引国际投资，需同步推进银行体系改革、打击腐败与恢复法治，才能支撑经济复苏。",
+      "importance": 7
+    },
+    {
+      "title": "哈马水泥厂3号线停产两年后复产",
+      "url": "https://levant24.com/en/article/hama-cement-plant-resumes-production-after-two-year-halt",
+      "source": "Levant24",
+      "summary": "叙利亚哈马水泥厂3号生产线于12月6日正式重启，此前已停摆两年，复产被视为当地工业与建材供应恢复的早期信号。",
+      "importance": 5
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "叙政权更迭两周年 大马士革举行纪念活动",
+      "url": "https://sana.sy/en/presidency/2366464/",
+      "source": "SANA 时政",
+      "summary": "12月8日叙总统沙拉在大马士革出席政权更迭两周年纪念活动，民众在伍麦叶广场集会；德国、利比亚方面发来贺信，约旦与土耳其以叙国旗色点亮地标。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "沙拉出席约旦会议 会见约旦国王与阿巴斯",
+      "url": "https://syrianobserver.com/foreign-actors/sharaa-meets-jordans-king-palestinian-president-on-sidelines-of-dead-sea-conference.html",
+      "source": "Syrian Observer",
+      "summary": "沙拉在死海侯赛因国王会议中心出席「战争中保护平民」国际会议，期间分别会见约旦国王与巴勒斯坦总统阿巴斯，议题涉及地区人道局势。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "智库顾问对叙以谈判持谨慎乐观",
+      "url": "https://syrianobserver.com/syrian-actors/crisis-group-adviser-sees-grounds-for-cautious-optimism-over-syria-israel-talks.html",
+      "source": "Syrian Observer",
+      "summary": "国际危机组织顾问表示，阿萨德政权倒台两年后，大马士革与以色列之间的合作前景出现谨慎乐观迹象，但实质进展仍待观察。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "本轮候选源高度集中于叙利亚本地媒体，国际视角与技术类信息缺位，读者宜对照多方信源核实重建与外交进展。",
+  "keywords": [
+    "叙利亚",
+    "政权更迭两周年",
+    "沙拉",
+    "制裁与银行改革",
+    "水泥复产",
+    "叙以谈判",
+    "战后重建"
+  ]
+}
