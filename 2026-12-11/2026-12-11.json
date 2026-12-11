@@ -1,0 +1,97 @@
+{
+  "hero_headline": "美国解除对叙全面出口限制，重建与追责并行推进",
+  "daily_overview": "12月10日至11日，叙利亚相关动态密集。财经层面，美国解除对叙全面出口管制，航空与汽车零部件等行业预期受益；大马士革商会两年新增6.3万余家企业会员；叙方在开罗呼吁加强阿拉伯经济合作。重建资金上，日本与联合国开发计划署签署7.01亿日元赠款协议，用于修复扎拉电站，供电、水务与电信仍是短板。时政方面，纳达·阿斯瓦德出任社会事务与劳工部长，叙内政部在国际人权日重申权利承诺；美国联邦调查局再次征集前情报官员战争罪线索，叙法院对旧政权高官作出缺席判决，过渡司法与追责并行推进。",
+  "tech_briefs": [
+    {
+      "title": "日本与联合国开发计划署赠款修复扎拉电站",
+      "url": "https://levant24.com/en/article/japan-and-undp-sign-grant-to-rehabilitate-zara-power-station",
+      "source": "Levant24",
+      "summary": "日本驻大马士革使馆与联合国开发计划署签署备忘录，提供7.01亿日元（逾430万美元）赠款，用于修复扎拉水电站，以缓解叙利亚长期电力短缺、恢复发电能力。",
+      "importance": 6
+    },
+    {
+      "title": "叙能源部门寻求合作改善供水服务",
+      "url": "https://sana.sy/en/economic/2367016/",
+      "source": "SANA 经济",
+      "summary": "叙能源部门副部长表示将寻求外部伙伴合作改善供水服务，重点在管网修复与设备更新，水务被列为重建优先事项之一。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚电信1.15万名员工纳入医疗保险",
+      "url": "https://sana.sy/en/economic/2367092/",
+      "source": "SANA 经济",
+      "summary": "叙利亚电信公司与保险方达成协议，覆盖11500名员工的医疗保险，属国有企业员工福利调整的一部分，也反映电信业在重建阶段的用工规模。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "美国解除对叙全面出口管制",
+      "url": "https://syrianobserver.com/syrian-actors/washington-lifts-comprehensive-export-controls-on-syria-opening-new-economic-prospects-amid-banking-challenges.html",
+      "source": "Syrian Observer",
+      "summary": "美国自12月8日起解除对叙全面出口限制，叙在美国出口管制框架下获得更宽松待遇，航空、汽车零部件等行业被视为首批受益领域，但银行结算渠道仍构成障碍。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "叙利亚在开罗呼吁加强阿拉伯经济合作",
+      "url": "https://sana.sy/en/economic/2367190/",
+      "source": "SANA 经济",
+      "summary": "叙利亚代表团在开罗会议上呼吁加强阿拉伯国家之间的经济与贸易联系，寻求投资与市场准入机会，以配合国内重建进程。",
+      "importance": 6
+    },
+    {
+      "title": "叙商会两年新增6.3万会员与企业",
+      "url": "https://sana.sy/en/economic/2367007/",
+      "source": "SANA 经济",
+      "summary": "叙利亚商会联合会称，两年内新增63202名会员及注册公司，官方将其视为私营部门商业活动回暖的指标之一。",
+      "importance": 6
+    },
+    {
+      "title": "大马士革论坛聚焦住房与重建机会",
+      "url": "https://sana.sy/en/investment/2366967/",
+      "source": "SANA 经济",
+      "summary": "大马士革举行论坛讨论住房短缺问题与重建投资机会，议题涉及建材供应、项目融资与规划审批等环节。",
+      "importance": 5
+    },
+    {
+      "title": "全球金价回落，叙本地金价持稳",
+      "url": "https://sana.sy/en/economic/2366978/",
+      "source": "SANA 经济",
+      "summary": "在国际金价下跌背景下，叙利亚市场金价保持稳定，本地汇率与进口成本被视为主要影响因素。",
+      "importance": 4
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "纳达·阿斯瓦德出任叙社会事务与劳工部长",
+      "url": "https://syrianobserver.com/who/nada-aswad-civil-society-advocate-appointed-syrias-new-social-affairs-minister.html",
+      "source": "Syrian Observer",
+      "summary": "叙总统任命公民社会倡导者纳达·阿斯瓦德为社会事务与劳工部长。她于2018至2023年任职联合国叙利亚问题特使办公室妇女咨询委员会，2023年起担任该委员会主席。",
+      "importance": 7
+    },
+    {
+      "title": "美国联邦调查局再征集叙前情报官员线索",
+      "url": "https://syrianobserver.com/foreign-actors/fbi-renews-appeal-for-information-on-former-syrian-intelligence-officials-wanted-for-war-crimes.html",
+      "source": "Syrian Observer",
+      "summary": "美国联邦调查局再次公开征集线索，追缉两名叙利亚前情报机构官员，二人被控涉战争罪，相关信息与悬赏通告同步更新。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙法院对旧政权多名高官作出缺席判决",
+      "url": "https://syrianobserver.com/syrian-actors/from-arrest-warrants-to-court-verdicts-key-figures-of-syrias-former-regime-facing-accountability.html",
+      "source": "Syrian Observer",
+      "summary": "叙利亚法院对多名前政权高层作出缺席死刑判决，案件覆盖逮捕令、庭审与判决各阶段，追责名单持续扩大，大马士革法院相关审理仍在进行。（多家报道）",
+      "importance": 7
+    }
+  ],
+  "editor_note": "叙利亚议题已从战场转向合同与法庭：出口管制松动带来机会，但银行结算与电力短缺仍是落地瓶颈，追责进程同样需要持续观察。",
+  "keywords": [
+    "美国解除对叙出口管制",
+    "叙利亚重建",
+    "过渡司法",
+    "战争罪追责",
+    "日本对叙援助",
+    "阿拉伯经济合作",
+    "基础设施修复"
+  ]
+}
