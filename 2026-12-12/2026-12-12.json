@@ -1,0 +1,91 @@
+{
+  "hero_headline": "美国解除对叙出口管制 叙重建外交并行",
+  "daily_overview": "12月12日前后，叙利亚议题集中显现战后重建与外部环境变化：美国自12月8日起解除对叙全面出口限制，但银行结算仍受制约；叙方在伊斯坦布尔寻求贸易投资伙伴，并派团参加世行复苏项目，电信领域有望迎中兴重返，和平核能合作亦在推进。时政上，阿萨德倒台两周年之际，联合国与新政府均强调安全、司法和经济挑战，土耳其议长访叙、内阁调整与以色列越境问题交织；返乡潮推进，但住房与服务缺失仍拖慢重建。",
+  "tech_briefs": [
+    {
+      "title": "叙电信与中兴签备忘录 拟重返市场",
+      "url": "https://sana.sy/en/syria/2367220/",
+      "source": "SANA 经济",
+      "summary": "叙利亚电信与中兴通讯签署谅解备忘录，为中兴重返叙市场铺路；通信基础设施重建可能带来设备、网络覆盖与运维合作，但仍受制裁与融资约束。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚推进和平核能与IAEA合作",
+      "url": "https://sana.sy/en/syria/2367428/",
+      "source": "SANA 时政",
+      "summary": "叙方称在和平利用核能方面取得进展，并深化与国际原子能机构合作；表述侧重技术合作与监管合规，具体项目和时间表未在摘要中披露。",
+      "importance": 6
+    },
+    {
+      "title": "叙汽车零部件展吸引约45家企业",
+      "url": "https://sana.sy/en/economic/2367400/",
+      "source": "SANA 经济",
+      "summary": "叙利亚汽车零部件展吸引约45家叙本国与国际企业参展，显示战后汽配供应链与贸易活动正在恢复；展会为本地经销商与外部供应商对接提供渠道。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "美国解除对叙全面出口限制",
+      "url": "https://syrianobserver.com/foreign-actors/washington-lifts-comprehensive-export-controls-on-syria-opening-new-economic-prospects-amid-banking-challenges.html",
+      "source": "Syrian Observer",
+      "summary": "美国自2026年12月8日起解除对叙利亚的全面出口限制，使其在美国出口法规下获得更有利待遇；报道同时指出，银行结算与融资障碍仍制约经济前景。",
+      "importance": 9
+    },
+    {
+      "title": "叙利亚赴伊斯坦布尔寻求贸易投资伙伴",
+      "url": "https://sana.sy/en/economic/2367390/",
+      "source": "SANA 经济",
+      "summary": "叙利亚在伊斯坦布尔峰会上寻求贸易与投资伙伴关系，重点在于吸引外部资本、拓展出口渠道并推动战后经济恢复；具体协议与规模尚未披露。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚代表团参加世行复苏项目",
+      "url": "https://sana.sy/en/economic/2367366/",
+      "source": "SANA 经济",
+      "summary": "叙利亚代表团赴日本参加世界银行主导的复苏项目，涉及重建融资与政策协调；这显示国际金融机构正逐步介入叙战后恢复进程。",
+      "importance": 8
+    },
+    {
+      "title": "叙利亚市场金价下跌50叙镑",
+      "url": "https://sana.sy/en/economic/2367550/",
+      "source": "SANA 经济",
+      "summary": "叙利亚市场黄金价格下跌50叙利亚镑，反映本地贵金属报价调整；报道未给出更具体的成交量与国际金价背景。",
+      "importance": 4
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "阿萨德倒台两周年 联合国评估叙路径",
+      "url": "https://levant24.com/en/article/un-outlines-syrias-path-forward-two-years-after-assad",
+      "source": "Levant24",
+      "summary": "阿萨德倒台两周年之际，联合国与新政府均强调安全、司法和经济是主要挑战；叙方称已收回国家并致力伙伴合作与复苏，重建路径仍待落实（多家报道）。",
+      "importance": 9
+    },
+    {
+      "title": "叙返乡潮推进 住房与服务短缺并存",
+      "url": "https://levant24.com/en/article/destroyed-homes-and-missing-services-stall-syrian-returns",
+      "source": "Levant24",
+      "summary": "叙利亚返乡人数增加，但大量住房被毁、基本服务缺失，仍拖慢返乡与安置；报道称数百万人在返国途中，重建进度与地方服务能力成为关键（多家报道）。",
+      "importance": 8
+    },
+    {
+      "title": "以色列对叙政策与边境摩擦受关注",
+      "url": "https://levant24.com/en/article/foreign-affairs-israels-new-foreign-policy-should-start-in-syria",
+      "source": "Levant24",
+      "summary": "叙利亚谴责以色列对库奈特拉和德拉乡村的最新越境行动；同时有分析称以色列新政府的外交政策应从叙利亚着手，边境安全与双边关系仍敏感（多家报道）。",
+      "importance": 8
+    }
+  ],
+  "editor_note": "叙利亚重建进入外部限制松动与内部治理磨合并行的阶段，金融通道、住房服务与边境安全仍是关键变量。",
+  "keywords": [
+    "叙利亚重建",
+    "出口管制",
+    "中兴",
+    "世界银行",
+    "阿萨德倒台两周年",
+    "返乡潮",
+    "以色列越境",
+    "IAEA"
+  ]
+}
