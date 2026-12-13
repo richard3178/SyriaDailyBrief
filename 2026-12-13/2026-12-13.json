@@ -1,0 +1,68 @@
+{
+  "hero_headline": "叙利亚多线推进：安全改革、外资流入与地区互联互通",
+  "daily_overview": "12 月 12 日至 13 日，叙利亚议题集中于经济重建与安全治理两端。财经面上，央行与财政部接入伊斯兰金融体系、拉塔基亚石膏项目酝酿重启、外国企业新增 265 家分支机构、四方互联互通项目两年过境卡车达 32 万辆，显示外资与陆路物流通道同步修复。时政面上，内政部公布安全机构重组方案，情报部门宣布抓获 ISIS 高级头目，外长与沙特方面就地区局势沟通。技术领域本期无独立信源覆盖，故暂缺。",
+  "tech_briefs": [],
+  "finance_briefs": [
+    {
+      "title": "叙利亚磋商重启拉塔基亚石膏项目",
+      "url": "https://sana.sy/en/economic/2367830/",
+      "source": "SANA 经济",
+      "summary": "叙方与建材企业 Knauf 就重启拉塔基亚石膏板项目进行磋商，涉及产能恢复与本地用工安排，具体投资规模与时间表尚未公布。",
+      "importance": 5
+    },
+    {
+      "title": "叙央行与财政部加入伊斯兰金融组织",
+      "url": "https://sana.sy/en/economic/2367753/",
+      "source": "SANA 经济",
+      "summary": "叙利亚中央银行与财政部加入伊斯兰金融服务机构，官方称旨在引入符合教法的融资工具，为重建项目拓宽资金来源。",
+      "importance": 6
+    },
+    {
+      "title": "四方互联互通推进 两年过境卡车 32 万辆",
+      "url": "https://sana.sy/en/economic/2367712/",
+      "source": "SANA 经济",
+      "summary": "涉及叙利亚的四方互联互通项目持续推进，官方称两年内过境卡车达 32 万辆，涵盖邻国间陆路货运与口岸通行安排。",
+      "importance": 7
+    },
+    {
+      "title": "外国企业在叙新增 265 家分支机构",
+      "url": "https://sana.sy/en/economic/2367623/",
+      "source": "SANA 经济",
+      "summary": "叙方统计显示外国企业新增 265 家分支机构，集中于贸易、物流与建材等领域，反映市场准入与营商登记流程逐步放开。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "叙内政部公布安全机构重组方案",
+      "url": "https://levant24.com/en/article/syrias-interior-ministry-details-security-overhaul",
+      "source": "Levant24",
+      "summary": "叙利亚内政部公布安全部门重组方案，涵盖机构调整、反恐行动与信息发布安排，官方称此举将提升执法协调与治理效率。",
+      "importance": 6
+    },
+    {
+      "title": "叙情报机构宣布抓获 ISIS 高级头目",
+      "url": "https://levant24.com/en/article/intelligence-chief-announces-arrest-of-senior-isis-leader",
+      "source": "Levant24",
+      "summary": "叙利亚情报机构宣布逮捕一名 ISIS 高级头目，官方媒体与 Levant24 均作报道，目前未披露抓捕地点与后续司法程序。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "叙外长与沙特外长会谈讨论地区局势",
+      "url": "https://sana.sy/en/politics/2367639/",
+      "source": "SANA 主站",
+      "summary": "叙利亚外长希巴尼与沙特外交大臣费萨尔亲王举行会谈，讨论双边关系与地区局势最新进展，会后未公布具体成果文件。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "本期信源集中于叙利亚官方媒体，经济活动数据多为官方口径，缺少第三方核验，读者宜结合后续披露判断。",
+  "keywords": [
+    "叙利亚",
+    "伊斯兰金融",
+    "互联互通",
+    "外资准入",
+    "安全改革",
+    "ISIS",
+    "沙叙关系"
+  ]
+}
