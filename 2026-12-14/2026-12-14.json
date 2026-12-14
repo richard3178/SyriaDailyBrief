@@ -1,0 +1,97 @@
+{
+  "hero_headline": "叙利亚重建提速：基础设施、能源与港口投资同步推进",
+  "daily_overview": "12月13日，叙利亚重建进入密集推进期。总统沙拉主持被毁地区基础设施修复会议，大马士革接连举行能源、汽配与投资对接活动，港口两年接卸2918艘船。世界银行支持的政府财务管理信息系统（SIFMIS）启动招标，海关现代化与农业技术推广同步推进，数字化治理成为技术主线。财经面聚焦油气修复、过境枢纽与外资合作。时政方面，安全部门宣布抓获ISIS高级头目，阿勒颇、哈塞克连续行动；以色列政局变动为叙以关系带来变量，返乡安置持续推进。",
+  "tech_briefs": [
+    {
+      "title": "世界银行支持叙利亚招标部署政府财务信息系统",
+      "url": "https://syrianobserver.com/society/world-bank-backed-tender-launched-to-deploy-sifmis-system-in-syria.html",
+      "source": "Syrian Observer",
+      "summary": "世界银行支持的招标启动，拟在叙利亚部署SIFMIS政府财务管理信息系统，用于整合预算编制、支付与账务流程，强化公共资金管理与财政透明度。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚扩大与WCO合作以升级海关系统",
+      "url": "https://sana.sy/en/economic/2367862/",
+      "source": "SANA 经济",
+      "summary": "叙方宣布扩大与世界海关组织（WCO）的合作，推进海关申报、风险管理和数据交换的标准化，以配合口岸扩容与转口贸易需求。",
+      "importance": 5
+    },
+    {
+      "title": "大马士革研讨会讨论推广保护性农业",
+      "url": "https://sana.sy/en/economic/2367859/",
+      "source": "SANA 经济",
+      "summary": "大马士革研讨会讨论在叙利亚农场扩大保护性农业，即以少耕、秸秆覆盖和轮作减少水土流失与灌溉用水，被视为干旱地区适用的农艺方案。",
+      "importance": 4
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "沙拉主持被毁地区基础设施修复会议",
+      "url": "https://syrianobserver.com/society/president-sharaa-chairs-meeting-on-rehabilitating-infrastructure-in-war-ravaged-areas.html",
+      "source": "Syrian Observer",
+      "summary": "叙利亚总统府称，沙拉主持会议审议被毁地区基础设施修复委员会进展，涉及供水、电力与道路等重建任务；总统府与SANA均发布相关消息。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "大马士革能源会议聚焦油气修复与投资",
+      "url": "https://sana.sy/en/syria/2368144/",
+      "source": "SANA 经济",
+      "summary": "大马士革能源专题会议审视叙利亚油气田修复面临的设备、资金与技术难题；同期SBBC能源会议开幕，讨论相关投资机会。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚港口两年接卸2918艘船",
+      "url": "https://sana.sy/en/economic/2368035/",
+      "source": "SANA 经济",
+      "summary": "叙方称过去两年港口共接卸2918艘船舶，正通过投资协议扩容泊位与装卸能力，以承接转口与进口需求。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚被视为IMEC过境走廊潜在枢纽",
+      "url": "https://levant24.com/en/article/syria-emerges-as-potential-imec-transit-hub",
+      "source": "Levant24",
+      "summary": "报道指出，伊拉克原油经陆路运至巴尼亚斯港的既有通道，使叙利亚具备成为「印度—中东—欧洲经济走廊」过境节点的潜力，但需港口与铁路配套。",
+      "importance": 6
+    },
+    {
+      "title": "大马士革国际汽配展显示市场回暖",
+      "url": "https://levant24.com/en/article/syria-auto-parts-expo-highlights-market-recovery",
+      "source": "Levant24",
+      "summary": "12月12日大马士革国际汽车零配件与附件展在展览中心开幕，参展规模被主办方视为汽车后市场需求回升与进口渠道恢复的信号。",
+      "importance": 5
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "叙安全部门宣布抓获ISIS高级头目",
+      "url": "https://levant24.com/en/article/syria-announces-arrest-of-senior-isis-leader",
+      "source": "Levant24",
+      "summary": "叙利亚情报总局12月12日宣布抓获一名ISIS高级头目；同期阿勒颇一次突击行动中一名安全人员阵亡，哈塞克袭击案嫌疑人被拘。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "以色列政局变动或影响对叙政策走向",
+      "url": "https://syrianobserver.com/syrian-actors/syria-and-the-eisenkot-government-can-israel-abandon-the-netanyahu-doctrine-in-syria.html",
+      "source": "Syrian Observer",
+      "summary": "分析文章认为，以色列由内塔尼亚胡过渡至艾森科特政府，为叙以关系调整提供有限空间，但短期内难以完全放弃既有军事施压路线。",
+      "importance": 6
+    },
+    {
+      "title": "返乡安置推进：28.6万户家庭回归",
+      "url": "https://sana.sy/en/syria/2368076/",
+      "source": "SANA 主站",
+      "summary": "叙方称「叙利亚无营地」计划实施以来已有28.6万户家庭返乡、549处营地关闭；相关会议同时指出返乡者仍面临住房与生计障碍。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "今日信息高度集中于叙利亚重建：会议与展会密集，但资金、能源与技术落地仍是关键变量，安全事件提醒过渡期风险未消。",
+  "keywords": [
+    "叙利亚重建",
+    "基础设施",
+    "油气修复",
+    "港口与过境",
+    "SIFMIS",
+    "反恐行动",
+    "返乡安置"
+  ]
+}
