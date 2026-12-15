@@ -1,0 +1,97 @@
+{
+  "hero_headline": "叙利亚能源与重建引资提速，英国收紧难民身份",
+  "daily_overview": "12月14日，叙利亚重建与对外合作进入密集期。财经面：大马士革与利雅得磋商联合石油项目，哈萨克斯坦企业拟参与工业与基建重建，叙方研究对前政权「恶债」主张的法律应对，并在绿色气候基金对话会上推介可融资环保项目。科技面：Sham Cash 完成大部分牌照要求，原子能机构与利比亚代表团磋商环境放射性调查，日本讨论电力与水务支持。时政面：英国撤销叙利亚难民身份引发遣返担忧，安全部队在拉卡抓获ISIS高层，叙方向安理会通报化武回收进展。",
+  "tech_briefs": [
+    {
+      "title": "Sham Cash 完成大部分牌照要求",
+      "url": "https://sana.sy/en/economic/2368182/",
+      "source": "SANA 经济",
+      "summary": "叙方电子支付机构 Sham Cash 已完成大部分牌照与合规要求，标志叙利亚数字支付向正式监管框架靠拢，为支付清算与跨境结算业务铺路。",
+      "importance": 5
+    },
+    {
+      "title": "叙原子能机构与利比亚磋商放射性环境调查",
+      "url": "https://sana.sy/en/syria/2368479/",
+      "source": "SANA 主站",
+      "summary": "叙利亚原子能委员会与利比亚代表团讨论环境放射性调查的技术合作，涉及监测方法、数据共享与人员培训，属两国科技协作的少有公开进展。",
+      "importance": 4
+    },
+    {
+      "title": "叙利亚与日本讨论电力水务领域支持",
+      "url": "https://sana.sy/en/economic/2368261/",
+      "source": "SANA 经济",
+      "summary": "叙日双方就电力与水务部门的技术支持与设备更新进行磋商，重点涉及发电运维、供水管网与人员培训，日方参与叙基础设施修复的可能性上升。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "叙沙在大马士革磋商联合石油项目",
+      "url": "https://sana.sy/en/economic/2368438/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与沙特在能源会谈中把联合石油项目列为重点，涉及勘探、炼化与供应合作，是叙新政府恢复地区能源往来的最新进展。",
+      "importance": 7
+    },
+    {
+      "title": "大马士革研究法律途径应对前政权「恶债」",
+      "url": "https://sana.sy/en/syria/2368397/",
+      "source": "SANA 经济",
+      "summary": "叙利亚正评估针对前政权所负「恶债」主张的法律选项，拟通过司法与外交渠道削减相关偿债责任，涉及境外债权方与多边机构。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚与哈萨克斯坦推进贸易投资合作",
+      "url": "https://sana.sy/en/investment/2368242/",
+      "source": "SANA 经济",
+      "summary": "大马士革论坛上哈方部长称本国企业愿参与叙工业与基础设施重建，双方讨论联合投资、运输物流与新贸易通道，具体协议仍待落实。（多家报道）",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚能源业重获国际关注",
+      "url": "https://levant24.com/en/article/syrias-energy-sector-draws-renewed-international-interest",
+      "source": "Levant24",
+      "summary": "叙英商业理事会在大马士革展览场启动能源会议，显示叙能源业重获国际关注；同期工业与投资活动扩张，经济复苏动能增强。（多家报道）",
+      "importance": 6
+    },
+    {
+      "title": "叙21K金价每克回落50叙镑",
+      "url": "https://sana.sy/en/economic/2368282/",
+      "source": "SANA 经济",
+      "summary": "叙利亚本地市场21K黄金价格每克下跌50叙镑，反映战后汇率与需求波动，金饰交易作为民众储值手段仍受关注。",
+      "importance": 4
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "英国撤销叙利亚难民身份引发遣返担忧",
+      "url": "https://syriadirect.org/uk-withdraws-syrian-refugee-status/",
+      "source": "Syria Direct",
+      "summary": "随阿萨德政权倒台，英国开始撤销在英叙利亚人的难民身份，多年重建生活的家庭面临被迫遣返与前景不明，相关群体表达担忧。",
+      "importance": 8
+    },
+    {
+      "title": "叙安全部队在拉卡抓获ISIS高级头目",
+      "url": "https://sana.sy/en/syria/2368435/",
+      "source": "SANA 时政",
+      "summary": "叙利亚安全部门在拉卡开展行动，逮捕一名ISIS高级领导人，官方称行动挫败相关袭击计划，显示东北部反恐清剿仍在持续。",
+      "importance": 7
+    },
+    {
+      "title": "叙向安理会通报化武回收与追责进展",
+      "url": "https://sana.sy/en/syria/2368488/",
+      "source": "SANA 时政",
+      "summary": "叙利亚向联合国安理会通报化学武器遗留物回收处置进展，并强调推进追责机制，涉及前政权遗留化武与国际核查合作。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "当日信息几乎全部来自叙利亚本地媒体，外部视角有限；对外合作与债务议题需持续跟踪核实。",
+  "keywords": [
+    "叙利亚重建",
+    "联合石油项目",
+    "恶债",
+    "Sham Cash",
+    "ISIS",
+    "难民遣返",
+    "绿色气候基金"
+  ]
+}
