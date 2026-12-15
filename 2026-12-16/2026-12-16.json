@@ -1,0 +1,105 @@
+{
+  "hero_headline": "叙利亚全域开放星链，同步推进支付统一与税制改革",
+  "daily_overview": "12月15日的资讯几乎全部围绕叙利亚战后重建展开。技术层面，大马士革向SpaceX发放许可、在全国范围提供星链服务，同时着手统一电子支付规则并推动邮政数字化；财经方面，总统签署法令改行月度预算、出台第5号法律给予税收豁免，金价则随美国通胀数据预期波动；时政层面，安全部队在三个省份抓获ISIS高级头目，叙欧就联系国协定举行磋商，而在英叙利亚难民的遣返风险引发关注。",
+  "tech_briefs": [
+    {
+      "title": "叙利亚向 SpaceX 发放许可，全国提供星链服务",
+      "url": "https://sana.sy/en/syria/2368649/",
+      "source": "SANA 主站",
+      "summary": "叙利亚批准 SpaceX 在全国范围提供星链互联网服务，被视作缓解战后通信基础设施短缺的举措，有望为偏远地区与重建项目提供宽带接入。",
+      "importance": 8
+    },
+    {
+      "title": "叙利亚着手统一全国电子支付规则",
+      "url": "https://sana.sy/en/economic/2368541/",
+      "source": "SANA 经济",
+      "summary": "叙利亚启动统一全国电子支付监管规则，意在打通目前相互分散的支付渠道，为后续数字金融、商户收单与跨境结算建立统一标准。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚邮政上线双语网站，扩展数字服务",
+      "url": "https://sana.sy/en/syria/2368503/",
+      "source": "SANA 时政",
+      "summary": "叙利亚邮政推出双语门户网站，提供业务查询与线上办理入口，属于公共服务数字化的一部分，便利境内外用户使用邮政与汇兑服务。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚与日本探讨多灾种早期预警合作",
+      "url": "https://sana.sy/en/syria/2368549/",
+      "source": "SANA 时政",
+      "summary": "双方就多灾种早期预警系统建设交换意见，涉及监测网络、技术援助与人员培训，日方在地震与极端天气预警方面的经验或被引入。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚寻求国际合作，扩建核医学与癌症治疗",
+      "url": "https://sana.sy/en/syria/2368537/",
+      "source": "SANA 时政",
+      "summary": "叙方拟通过国际合作引进核医学设备与放射性药物，以提升癌症诊疗能力，合作内容涉及设备采购、医师培训与辐射安全监管配套。",
+      "importance": 6
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "美国通胀数据公布前，叙利亚金价走高",
+      "url": "https://sana.sy/en/economic/2368613/",
+      "source": "SANA 经济",
+      "summary": "叙利亚市场金价上涨，投资者等待美国通胀数据出炉，以此判断美元与利率走向，短期内金价仍受外部数据与汇率预期主导。",
+      "importance": 5
+    },
+    {
+      "title": "沙拉总统签署法令，2025 财年改行月度预算",
+      "url": "https://sana.sy/en/presidency/2368656/",
+      "source": "SANA 主站",
+      "summary": "叙利亚总统沙拉签署法令，批准 2025 财年按月编制与执行预算，取代以往年度预算方式，以提升财政支出的灵活性与可控性。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚颁布 2026 年第 5 号法律，给予税收豁免",
+      "url": "https://sana.sy/en/presidency/2368661/",
+      "source": "SANA 时政",
+      "summary": "沙拉总统签署 2026 年第 5 号法律，对特定领域给予税收豁免，配合重建与投资吸引目标，适用对象与期限以官方文本为准。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚证交所成交 194 笔，金额约 680 万叙镑",
+      "url": "https://sana.sy/en/economic/2368525/",
+      "source": "SANA 经济",
+      "summary": "叙利亚证券交易所当日录得 194 笔交易，成交额约 680 万叙镑，相当于 5.07 万美元，显示市场流动性仍处较低水平。",
+      "importance": 4
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "叙利亚三省突袭，抓获 ISIS 高级头目",
+      "url": "https://levant24.com/en/article/senior-isis-leader-arrested-in-syrian-raids-over-three-provinces",
+      "source": "Levant24",
+      "summary": "叙安全部队在三个省份展开突袭，抓获 ISIS 高级成员阿卡尔，其为前头目巴格达迪的旧部；美国中央司令部对此表示赞赏。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "叙利亚与欧盟磋商合作及联系国协定",
+      "url": "https://sana.sy/en/politics/2368675/",
+      "source": "SANA 主站",
+      "summary": "叙欧官员就双边合作与联系国协定举行磋商，议题涉及制裁安排、重建投资与人员往来，具体成果与时间表尚未公布。",
+      "importance": 7
+    },
+    {
+      "title": "报道称在英叙利亚难民面临遣返风险",
+      "url": "https://levant24.com/en/article/syrian-refugees-in-britain-at-risk-of-refoulement",
+      "source": "Levant24",
+      "summary": "报道指出，在英国生活多年的叙利亚难民面临被遣返风险，法律界人士担忧相关评估未充分考虑原籍地区的安全与现实条件。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "当日资讯高度集中于叙利亚重建：通信、支付与税制改革同步推进，安全与外交进展仍取决于外部条件能否配合。",
+  "keywords": [
+    "叙利亚重建",
+    "星链",
+    "电子支付",
+    "税收豁免",
+    "ISIS",
+    "联系国协定",
+    "金价",
+    "早期预警"
+  ]
+}
