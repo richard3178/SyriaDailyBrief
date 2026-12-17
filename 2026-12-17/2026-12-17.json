@@ -1,0 +1,105 @@
+{
+  "hero_headline": "以军炮击联合国哨所致两名维和人员死亡",
+  "daily_overview": "叙利亚当日多线并进：政治上，以军炮击南部联合国哨所致两名尼泊尔维和人员死亡、约15人受伤，叙方与沙特启动互派军事训练，并与欧盟举行首次政治委员会会议；经济上，俄罗斯恢复对叙原油供应，叙方设定50%公共债务上限、禁止政府交易使用外币，国企亏损下降95%；技术上，SpaceX获准在叙提供星链服务，放射性同位素出口拓展核医学合作，能源展SOG 2026闭幕。",
+  "tech_briefs": [
+    {
+      "title": "叙利亚向SpaceX发放星链运营许可",
+      "url": "https://levant24.com/en/article/starlink-license-marks-new-chapter-for-syrian-internet",
+      "source": "Levant24",
+      "summary": "叙利亚批准SpaceX提供星链卫星互联网服务的许可，被视为叙电信部门开放与网络基础设施重建的一步，具体资费与落地时间尚未公布。",
+      "importance": 8
+    },
+    {
+      "title": "叙向四国出口放射性同位素 拓展核医学",
+      "url": "https://syrianobserver.com/foreign-actors/syria-exports-radioisotopes-to-four-arab-countries-expands-nuclear-medicine-program.html",
+      "source": "Syrian Observer",
+      "summary": "叙利亚向卡塔尔、阿曼、约旦和黎巴嫩出口放射性同位素，作为扩大和平利用核能与区域科研合作的一部分，并推动核医学诊疗项目。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚国际油气能源展SOG 2026闭幕",
+      "url": "https://sana.sy/en/economic/2368823/",
+      "source": "SANA 经济",
+      "summary": "叙利亚国际石油、天然气与能源展SOG 2026在大马士革结束，参展企业围绕油气设备、能源基建与投资机会展开对接。",
+      "importance": 5
+    },
+    {
+      "title": "叙石油公司与中企探讨油田服务合资",
+      "url": "https://sana.sy/en/syria/2368949/",
+      "source": "SANA 经济",
+      "summary": "叙利亚石油公司与中国安东就成立合资公司、开展油田服务进行磋商，涉及设备、技术引进与人员培训等合作方向。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "俄罗斯恢复对叙利亚原油供应",
+      "url": "https://syrianobserver.com/foreign-actors/russia-resumes-crude-oil-shipments-to-syria-after-months-long-hiatus.html",
+      "source": "Syrian Observer",
+      "summary": "据彭博报道，俄罗斯在暂停数月后恢复向叙利亚出口原油，为2026年8月供应中止以来的首次，数量与频次未披露。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚设50%公共债务上限并作政策解读",
+      "url": "https://sana.sy/en/economic/2369033/",
+      "source": "SANA 经济",
+      "summary": "叙利亚官方以问答形式解释公共债务上限设为其国内生产总值50%的含义，涉及财政纪律、举债空间与重建融资安排。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚禁止政府交易使用外币结算",
+      "url": "https://sana.sy/en/economic/2368977/",
+      "source": "SANA 经济",
+      "summary": "叙方规定国内政府交易不得使用外币，须以本币结算，意在提升对本币的需求并统一财政与采购的结算标准。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚国有企业亏损下降95%",
+      "url": "https://sana.sy/en/economic/2368960/",
+      "source": "SANA 经济",
+      "summary": "叙利亚官方通报国有企业亏损较此前下降约95%，并将其归因于结构调整与成本控制，统计基数与时间范围未详细说明。",
+      "importance": 6
+    },
+    {
+      "title": "叙土商界探讨工业领域投资合作",
+      "url": "https://sana.sy/en/economic/2369030/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与土耳其商务代表团就工业投资对接举行会谈，讨论产能合作、原料供应和工业园区项目等具体议题。",
+      "importance": 5
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "以军炮击联合国哨所致两名维和人员死亡",
+      "url": "https://syrianobserver.com/foreign-actors/two-un-peacekeepers-killed-15-injured-in-israeli-shelling-in-southern-syria.html",
+      "source": "Syrian Observer",
+      "summary": "以军炮击叙南部联合国设施，造成两名尼泊尔维和人员死亡、约15人受伤；叙方谴责并称安理会将开会讨论，约旦等国亦予谴责。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "叙利亚与沙特启动互派军事训练项目",
+      "url": "https://syrianobserver.com/security/syrian-defense-ministry-announces-joint-military-training-program-with-saudi-arabia.html",
+      "source": "Syrian Observer",
+      "summary": "叙国防部宣布依据双边防务合作协议，近期与沙特互派军事训练项目，被视为两国安全关系进一步升温的标志。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚与欧盟举行首次政治委员会会议",
+      "url": "https://syrianobserver.com/foreign-actors/syria-and-the-eu-launch-first-political-committee-meeting-in-damascus-as-partnership-talks-gather-momentum.html",
+      "source": "Syrian Observer",
+      "summary": "叙利亚与欧盟在大马士革举行首次政治委员会会议，延续前政权倒台后双方关系逐步恢复的势头，为伙伴关系谈判铺路。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "当日信息以重建开放与安全风险两条主线交织：经济举措密集，但南部维和营地遇袭提醒外部风险未消。",
+  "keywords": [
+    "叙利亚重建",
+    "星链许可",
+    "原油供应",
+    "公共债务上限",
+    "联合国维和",
+    "沙特军事合作",
+    "欧盟对话",
+    "核医学出口"
+  ]
+}
