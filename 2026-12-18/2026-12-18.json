@@ -1,0 +1,83 @@
+{
+  "hero_headline": "以色列袭击联合国维和阵地 叙利亚推进经贸重建",
+  "daily_overview": "当日资讯集中于叙利亚战后重建与维和危机。时政上，以色列炮击联合国脱离接触观察员部队阵地致维和人员伤亡，多国与阿拉伯联盟谴责并要求追责；阿萨德倒台两周年之际，大马士革阅兵，曼比季革命者称被边缘化。财经上，叙利亚与奥地利签署航空运输协议，每周最多14班航班并扩展重建合作；大马士革证交所成交低迷，金价小幅上行。科技侧以农业科研为主，ICARDA 十五万份种子样本与本地实验室提供种源与技术支撑，叙石油公司与中国企业探讨油田服务合资。",
+  "tech_briefs": [
+    {
+      "title": "ICARDA 保存15万份种子样本支撑农业恢复",
+      "url": "https://sana.sy/en/syria/2369370/",
+      "source": "SANA 经济",
+      "summary": "国际干旱地区农业研究中心（ICARDA）表示，其种质库已保存约15万份种子样本，为叙利亚农户恢复种植提供耐旱品系与种源，被视为战后农业复产的基础性资源。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚农业实验室推动科研并提升生产效率",
+      "url": "https://sana.sy/en/economic/2369406/",
+      "source": "SANA 经济",
+      "summary": "叙利亚农业部门下属实验室开展作物育种、土壤与投入品检测等研究，官方称相关数据已用于指导农户选种与施肥，以在资金与农资受限的条件下提升单位面积产量。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚石油公司与中国安东探讨油田服务合资",
+      "url": "https://levant24.com/en/article/spc-and-chinas-anton-eye-joint-oil-services-venture",
+      "source": "Levant24",
+      "summary": "叙利亚石油公司与中国安东油田服务集团就设立油田服务合资企业进行探讨，涉及钻井、修井与增产等技术服务，目的在恢复油田产能并降低对外部承包商的依赖。",
+      "importance": 6
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "叙利亚与奥地利签署航空运输协议",
+      "url": "https://sana.sy/en/economic/2369341/",
+      "source": "SANA 经济",
+      "summary": "双方在奥地利外长率团访问大马士革期间签署航空运输协议，允许两国间每周最多14班航班，并探讨重建、投资与安全领域合作，被视为叙利亚对外通道恢复的一步。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "大马士革证券交易所单日成交733万叙镑",
+      "url": "https://sana.sy/en/economic/2369178/",
+      "source": "SANA 经济",
+      "summary": "大马士革证券交易所当日成交额约733万叙利亚镑，折合约5.45万美元，成交规模与上市公司数量仍显示市场流动性处于低位。",
+      "importance": 4
+    },
+    {
+      "title": "叙利亚市场金价每克上涨0.74美元",
+      "url": "https://sana.sy/en/economic/2369233/",
+      "source": "SANA 经济",
+      "summary": "叙利亚本地黄金报价每克上涨0.74美元，价格变动同时反映本币汇率走势与居民对硬资产避险需求的强弱。",
+      "importance": 3
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "多国谴责以色列袭击联合国维和部队阵地",
+      "url": "https://levant24.com/en/article/international-condemnation-follows-israeli-shelling-ahead-of-undof-vote",
+      "source": "Levant24",
+      "summary": "以色列对叙利亚南部联合国脱离接触观察员部队（UNDOF）阵地的炮击造成维和人员伤亡，叙外交部、阿拉伯联盟、瑞士、加拿大与尼泊尔等相继谴责并要求追责，袭击发生在安理会相关表决前。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "阿萨德倒台两周年：曼比季革命者称被边缘化",
+      "url": "https://syriadirect.org/the-revolution-must-continue-manbijs-unfulfilled-aspirations/",
+      "source": "Syria Direct",
+      "summary": "阿萨德政权倒台两周年之际，大马士革举行建军阅兵并有多名官员分列总统两侧；曼比季早期革命参与者则表示在新政治秩序中被排除，认为革命诉求尚未兑现。（多家报道）",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚红新月会向哈塞克830户流离家庭送粮",
+      "url": "https://sana.sy/en/syria/2369363/",
+      "source": "SANA 时政",
+      "summary": "叙利亚阿拉伯红新月会方面称，已向哈塞克省830户流离失所家庭发放食品救援物资，当地援助需求仍持续存在。",
+      "importance": 5
+    }
+  ],
+  "editor_note": "本简报已合并同一事件的多家报道；谴责能否转化为对维和人员的具体保护安排，仍需观察安理会后续动作。",
+  "keywords": [
+    "叙利亚",
+    "联合国脱离接触观察员部队",
+    "以色列",
+    "航空运输协议",
+    "油田服务合资",
+    "农业种子库",
+    "战后重建"
+  ]
+}
