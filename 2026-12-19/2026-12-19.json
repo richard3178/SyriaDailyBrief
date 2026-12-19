@@ -1,0 +1,61 @@
+{
+  "hero_headline": "叙利亚获83国声援，美方推动重启叙以谈判",
+  "daily_overview": "本期资讯集中于叙利亚重建进程。时政方面，联合国维和人员遇袭引发国际关注，83国表态支持叙方，美方正推动重启叙以谈判；国内则围绕儿童羁押案件与战后遗留爆炸物仍有安全隐忧。财经方面，叙政府将减贫、壮大中产与扩大生产列为核心目标，并计划2027年新增20余条国际航线，试图把经济复苏转化为民生改善。本期科技板块暂无新增候选条目。",
+  "tech_briefs": [],
+  "finance_briefs": [
+    {
+      "title": "叙利亚计划2027年新增20余个国际航线目的地",
+      "url": "https://sana.sy/en/syria/2369674/",
+      "source": "SANA 经济",
+      "summary": "叙民航部门表示，计划在2027年新增20多个国际航班目的地，以恢复对外联通、配合重建期的人员往来与货物运输需求。",
+      "importance": 6
+    },
+    {
+      "title": "沙雷阿将减贫与壮大中产列为施政优先",
+      "url": "https://sana.sy/en/syria/2369712/",
+      "source": "SANA 时政",
+      "summary": "叙利亚总统沙雷阿强调以减贫、扩大中产阶层和支持生产为优先方向，提出把经济成果落到民众生活水平上。",
+      "importance": 7
+    },
+    {
+      "title": "叙政府推动经济复苏转化为民生改善",
+      "url": "https://sana.sy/en/economic/2369545/",
+      "source": "SANA 经济",
+      "summary": "叙政府称正把宏观经济恢复成果向民生领域传导，重点改善居民生活条件，并强调仍需外部投资与营商环境改善配合。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "维和人员遇袭 83国表态支持叙利亚",
+      "url": "https://sana.sy/en/politics/2369638/",
+      "source": "SANA 主站",
+      "summary": "叙方称以色列袭击联合国脱离接触观察员部队阵地，致4名尼泊尔籍维和人员死亡；83国表态支持叙主权，多国及叙人权组织呼吁独立调查。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "美方在以色列政府更迭后寻求重启叙以谈判",
+      "url": "https://syrianobserver.com/syrian-actors/washington-seeks-to-revive-syria-israel-talks-following-change-of-government-in-israel.html",
+      "source": "Syrian Observer",
+      "summary": "美方官员对路透表示，叙方公开寻求与邻国和平、以方要求边境安全与平静，两者目标相容，正推动恢复叙以谈判。",
+      "importance": 8
+    },
+    {
+      "title": "阿勒颇北部监狱三名儿童获释 内政部说明情况",
+      "url": "https://syrianobserver.com/society/three-children-freed-after-more-than-six-years-in-northern-aleppo-prison-interior-ministry-explains-circumstances.html",
+      "source": "Syrian Observer",
+      "summary": "三名自2020年起被关押的儿童在阿勒颇北部监狱获释，由亲属照护，其母仍在押；叙内政部就羁押情况作出说明，事件引发对儿童保护机制的关注。（多家报道）",
+      "importance": 6
+    }
+  ],
+  "editor_note": "本期条目来源集中于叙利亚官方通讯社与本地媒体，外部视角有限，涉叙表态与指控建议交叉核实。",
+  "keywords": [
+    "叙利亚重建",
+    "联合国脱离接触观察员部队",
+    "叙以谈判",
+    "经济复苏",
+    "国际航线",
+    "儿童保护",
+    "战后遗留爆炸物"
+  ]
+}
