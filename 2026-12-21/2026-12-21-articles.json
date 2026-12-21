@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-21",
+  "articles": [
+    {
+      "sourceId": "sana-economy",
+      "title": "HOST EXPO SYRIA opens in Damascus with 125 participating companies",
+      "url": "https://sana.sy/en/syria/2370214/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 经济",
+      "subcategory": "investment",
+      "summary": "据 SANA 经济报道，HOST EXPO SYRIA 展会在叙利亚大马士革开幕，共有 125 家企业参展。"
+    },
+    {
+      "sourceId": "sana-economy",
+      "title": "Automation helps modernise Syrian factories and improve production efficiency",
+      "url": "https://sana.sy/en/economic/2370103/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 经济",
+      "subcategory": "investment",
+      "summary": "据 SANA 经济报道，自动化技术正帮助叙利亚工厂实现现代化，并提升生产效率。"
+    },
+    {
+      "sourceId": "sana-economy",
+      "title": "Starlink could expand internet access and competition in Syria",
+      "url": "https://sana.sy/en/economic/2370082/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 经济",
+      "subcategory": "investment",
+      "summary": "据 SANA 经济报道，Starlink 卫星互联网服务有望扩大叙利亚的互联网接入范围，并增加当地市场的竞争。"
+    },
+    {
+      "sourceId": "sana-economy",
+      "title": "Syria’s IFSB membership opens path to modernizing Islamic banking",
+      "url": "https://sana.sy/en/economic/2370030/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 经济",
+      "subcategory": "news",
+      "summary": "据SANA报道，叙利亚获准加入伊斯兰金融服务委员会（IFSB），此举被视为该国推动伊斯兰银行业现代化、对接国际监管标准的重要一步。"
+    },
+    {
+      "sourceId": "sana-economy",
+      "title": "US export-control easing opens new trade prospects for Syria",
+      "url": "https://sana.sy/en/economic/2369975/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 经济",
+      "subcategory": "news",
+      "summary": "据SANA报道，美国放宽出口管制，为叙利亚带来新的贸易前景，涉及贸易渠道与商业机会的拓展。"
+    },
+    {
+      "sourceId": "sana-economy",
+      "title": "Syria’s push to curb dollarization hinges on market stability",
+      "url": "https://sana.sy/en/economic/2369950/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 经济",
+      "subcategory": "news",
+      "summary": "据SANA报道，叙利亚抑制经济美元化的推进成效取决于市场稳定状况，货币与汇率环境的稳定被视为关键前提。"
+    },
+    {
+      "sourceId": "sana-economy",
+      "title": "NCMP affirms close follow-up of families’ demands regarding Mezzeh Military Airport",
+      "url": "https://sana.sy/en/syria/2370233/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 经济",
+      "subcategory": "world",
+      "summary": "叙利亚失踪人员事务委员会表示，正密切跟进失踪者家属就梅泽军用机场问题提出的诉求。"
+    },
+    {
+      "sourceId": "sana-economy",
+      "title": "Syria, Cyprus discuss boosting cooperation in natural disaster response",
+      "url": "https://sana.sy/en/syria/2370222/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 经济",
+      "subcategory": "world",
+      "summary": "叙利亚与塞浦路斯举行会谈，讨论加强自然灾害应急响应领域的合作。"
+    },
+    {
+      "sourceId": "levant24",
+      "title": "Syria Honors Women Searching for the Missing",
+      "url": "https://levant24.com/en/article/syria-honors-women-searching-for-the-missing",
+      "excerpt": "Buthaina al-Farhan, mother of a 15-year-old son who went missing in Deir Ezzor in January 2013. (Levant24) In a landmark ceremony at the Golden Mezzeh Hotel in…",
+      "publishedAt": "2026-12-20T14:57:00.000Z",
+      "category": "politics",
+      "source": "Levant24",
+      "subcategory": "world",
+      "summary": "叙利亚在大马士革金色梅泽酒店举行表彰仪式，向多年寻找失踪亲人的女性致敬。其中母亲布赛娜·法尔汉的儿子于2013年1月在代尔祖尔失踪，当时年仅15岁。"
+    },
+    {
+      "sourceId": "levant24",
+      "title": "US Presses New Israeli Government for Security Deal With Syria",
+      "url": "https://levant24.com/en/article/us-presses-new-israeli-government-for-security-deal-with-syria",
+      "excerpt": "Israel's Prime Minister Gadi Eisenkot attends the parliamentary meeting at the parliament in Jerusalem on December 14, 2026. (AFP) The Trump administration is…",
+      "publishedAt": "2026-12-20T09:16:00.000Z",
+      "category": "politics",
+      "source": "Levant24",
+      "subcategory": "world",
+      "summary": "特朗普政府向以色列新政府施压，要求其与叙利亚达成安全协议。以色列总理加迪·艾森科特出席在耶路撒冷举行的议会会议。"
+    },
+    {
+      "sourceId": "levant24",
+      "title": "Integration Advances as Former SDF Networks Restructure",
+      "url": "https://levant24.com/en/article/integration-advances-as-former-sdf-networks-restructure",
+      "excerpt": "President Ahmad al-Sharaa met with Mazloum Abdi, presidential adviser and former SDF commander, to discuss the integration process and Kurdish affairs.…",
+      "publishedAt": "2026-12-20T03:25:00.000Z",
+      "category": "politics",
+      "source": "Levant24",
+      "subcategory": "world",
+      "summary": "叙利亚总统艾哈迈德·沙拉会见总统顾问、前叙利亚民主力量指挥官马兹卢姆·阿卜迪，讨论整合进程与库尔德事务，前SDF网络正推进重组。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Syria’s aviation authority discusses international cooperation with diplomatic missions",
+      "url": "https://sana.sy/en/syria/2370196/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚民航部门与驻叙外交使团举行会谈，讨论航空领域国际合作事宜。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "President al-Sharaa issues decree establishing Syria’s Higher Health Council",
+      "url": "https://sana.sy/en/syria/2370174/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚总统沙拉颁布法令，宣布设立叙利亚最高卫生委员会。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "President al-Sharaa appoints head of Planning Authority, deputy emergency minister",
+      "url": "https://sana.sy/en/syria/2370170/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚总统沙拉发布任命，确定计划局局长及紧急事务部副部长人选。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Syria’s Supreme Constitutional Court suspends 2012 counterterrorism law",
+      "url": "https://sana.sy/en/syria/2370167/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚最高宪法法院决定中止2012年反恐法的适用。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "President al-Sharaa receives Polish foreign minister to discuss closer ties",
+      "url": "https://sana.sy/en/presidency/2370141/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚总统沙拉会见波兰外长，双方就加强双边关系进行讨论。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Poland reopens embassy in Damascus, pledges support for Syria’s reforms",
+      "url": "https://sana.sy/en/politics/2370129/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "波兰重新开放其驻大马士革大使馆，并承诺支持叙利亚的改革进程。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Syrian and Nepalese delegations visit UNDOF base following Israeli shelling",
+      "url": "https://sana.sy/en/syria/2370216/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world",
+      "summary": "在以色列炮击事件之后，叙利亚与尼泊尔代表团前往联合国脱离接触观察员部队（UNDOF）基地进行访问。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Syrian, Polish defense officials discuss strengthening cooperation and military ties",
+      "url": "https://sana.sy/en/syria/2370164/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world",
+      "summary": "叙利亚与波兰国防官员举行会谈，讨论加强双方合作与军事关系。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "75 displaced Syrian families leave Khirbet al-Joz camps, return home in Idlib",
+      "url": "https://sana.sy/en/syria/2370155/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world",
+      "summary": "75户流离失所的叙利亚家庭离开希尔拜特乔兹营地，返回伊德利卜的家园。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Syria, Poland sign memorandum to strengthen strategic cooperation",
+      "url": "https://sana.sy/en/syria/2370097/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world",
+      "summary": "叙利亚与波兰签署一份谅解备忘录，以加强两国战略合作。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Poland restores diplomatic presence in Damascus, seeks stronger ties with Syria",
+      "url": "https://sana.sy/en/syria/2370057/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Syria has trained more than 20,000 security personnel, interior minister says",
+      "url": "https://sana.sy/en/syria/2370044/",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world"
+    }
+  ]
+}

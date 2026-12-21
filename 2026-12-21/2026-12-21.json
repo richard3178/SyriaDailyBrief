@@ -1,0 +1,84 @@
+{
+  "hero_headline": "叙利亚多线推进：安全磋商、武装整编与经济开放",
+  "daily_overview": "12月20日的叙利亚资讯集中于三条主线。经济上，大马士革举办 HOST EXPO SYRIA，125 家企业参展；美方放松出口管制被视为贸易新窗口，而抑制美元化仍取决于市场与本币信心；叙方加入伊斯兰金融服务委员会，寻求银行业标准接轨。技术层面，Starlink 被视为扩大互联网接入与竞争的可选项，工厂自动化则被用于提升生产效率。时政上，美方施压以色列新政府与叙达成安全安排，前 SDF 网络整编推进，最高宪法法院中止 2012 年反恐法，波兰恢复在叙外交存在并签署战略合作备忘录。",
+  "tech_briefs": [
+    {
+      "title": "Starlink 或扩大叙利亚互联网接入与市场竞争",
+      "url": "https://sana.sy/en/economic/2370082/",
+      "source": "SANA 经济",
+      "summary": "叙方经济媒体指出，Starlink 卫星互联网若获准进入，有望扩大网络覆盖并引入竞争，目前仍处于可行性讨论阶段，尚未公布落地时间表与监管安排。",
+      "importance": 6
+    },
+    {
+      "title": "自动化改造推动叙利亚工厂提升生产效率",
+      "url": "https://sana.sy/en/economic/2370103/",
+      "source": "SANA 经济",
+      "summary": "报道称叙利亚部分工厂引入自动化设备改造生产线，以提升产能与生产稳定性；报道未披露具体投资规模、涉及企业及设备来源，成效有待后续观察。",
+      "importance": 5
+    },
+    {
+      "title": "叙加入伊斯兰金融服务委员会，推动银行业标准接轨",
+      "url": "https://sana.sy/en/economic/2370030/",
+      "source": "SANA 经济",
+      "summary": "叙利亚成为伊斯兰金融服务委员会（IFSB）成员，官方称有助引入审慎监管与资本充足等国际标准，为伊斯兰银行业现代化及跨境金融合作提供制度基础。",
+      "importance": 6
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "HOST EXPO SYRIA 在大马士革开幕，125 家企业参展",
+      "url": "https://sana.sy/en/syria/2370214/",
+      "source": "SANA 经济",
+      "summary": "展会在大马士革开幕，共有 125 家企业参展，涵盖酒店与餐饮设备等领域，被视为叙方恢复商业往来、吸引外部采购与投资的窗口。",
+      "importance": 6
+    },
+    {
+      "title": "美方放松出口管制，为叙利亚带来新贸易空间",
+      "url": "https://sana.sy/en/economic/2369975/",
+      "source": "SANA 经济",
+      "summary": "叙方经济媒体称，美国放宽部分出口管制后，叙企在设备、备件与技术服务采购上的限制有所减少，但实际适用范围与合规细则仍待明确。",
+      "importance": 8
+    },
+    {
+      "title": "抑制美元化取决于市场稳定与本币信心",
+      "url": "https://sana.sy/en/economic/2369950/",
+      "source": "SANA 经济",
+      "summary": "叙方讨论减少经济美元化的路径，相关观点认为本币信心、汇率稳定与支付体系完善是前提，需同步推进银行体系与结算工具建设。",
+      "importance": 7
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "美方施压以色列新政府与叙利亚达成安全安排",
+      "url": "https://levant24.com/en/article/us-presses-new-israeli-government-for-security-deal-with-syria",
+      "source": "Levant24",
+      "summary": "Levant24 报道，特朗普政府正向以色列新政府施压，推动其与叙利亚达成安全协议；具体条款、时间表及双方是否公开确认尚未明朗。",
+      "importance": 9
+    },
+    {
+      "title": "前 SDF 网络整编推进，沙拉与阿卜迪会谈",
+      "url": "https://levant24.com/en/article/integration-advances-as-former-sdf-networks-restructure",
+      "source": "Levant24",
+      "summary": "叙利亚总统沙拉会见总统顾问、前 SDF 指挥官阿卜迪，讨论整编进程与库尔德事务；报道称原 SDF 相关网络正进行结构重组。",
+      "importance": 8
+    },
+    {
+      "title": "叙最高宪法法院中止 2012 年反恐法",
+      "url": "https://sana.sy/en/syria/2370167/",
+      "source": "SANA 主站",
+      "summary": "叙利亚最高宪法法院决定中止 2012 年反恐法的适用，该法长期用于涉恐案件的羁押与审判；后续替代性法律安排及已决案件处理尚待说明。",
+      "importance": 8
+    }
+  ],
+  "editor_note": "当日信息多源自叙利亚官方渠道，开放与整编叙事密集，但协议条款、投资落地与安全形势仍需交叉验证。",
+  "keywords": [
+    "叙利亚",
+    "经济开放",
+    "出口管制",
+    "Starlink",
+    "SDF 整编",
+    "反恐法",
+    "波兰外交",
+    "IFSB"
+  ]
+}
