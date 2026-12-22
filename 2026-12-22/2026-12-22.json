@@ -1,0 +1,104 @@
+{
+  "hero_headline": "叙利亚开放外资全资持股，欧洲多国恢复外交接触",
+  "daily_overview": "当日资讯集中于叙利亚战后重建。财经侧，大马士革向科威特企业提出外资可全资持股与税收豁免，Namaa 计划将投资组合翻倍；阿拉里达口岸重开、鱼类进口放开以平抑冬价，大马士革证交所单日成交仅 3.32 万美元。产业与科技侧，Syriatel 与黎巴嫩 Touch 签署数据漫游降费协议，创业峰会筹备方提议设立国家级创新平台。时政侧，波兰恢复与叙外交关系，爱沙尼亚设名誉领事馆并推动解除欧盟剩余制裁；以色列在库奈特拉的军事行动持续升级。",
+  "tech_briefs": [
+    {
+      "title": "Syriatel 与 Touch 签约 下调黎巴嫩境内数据漫游费",
+      "url": "https://sana.sy/en/syria/2370467/",
+      "source": "SANA 主站",
+      "summary": "叙利亚移动运营商 Syriatel 与黎巴嫩运营商 Touch 签署协议，降低 Syriatel 用户在黎巴嫩的数据漫游资费，被视为两国电信互联与人员往来逐步恢复的信号。",
+      "importance": 6
+    },
+    {
+      "title": "叙创业峰会筹备方提议设立国家级创新平台",
+      "url": "https://sana.sy/en/economic/2370402/",
+      "source": "SANA 经济",
+      "summary": "叙利亚创业峰会组织者提出建立国家级创新平台的设想，试图将孵化、融资与政策支持整合到统一入口，降低初创企业跨部门对接成本。",
+      "importance": 6
+    },
+    {
+      "title": "ACSAD 推进重点项目 支持叙利亚农业恢复",
+      "url": "https://sana.sy/en/economic/2370400/",
+      "source": "SANA 经济",
+      "summary": "阿拉伯干旱区与旱地研究中心（ACSAD）推进多项农业重点项目，方向包括良种、灌溉与土地修复，配合叙利亚农业复产与粮食自给需求。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚评估甜叶菊潜力 拟发展本地甜味剂产业",
+      "url": "https://sana.sy/en/economic/2370281/",
+      "source": "SANA 经济",
+      "summary": "叙利亚有关部门研究甜叶菊种植与加工潜力，考虑以减少食糖进口依赖为目标，培育本地天然甜味剂产业链，目前仍处可行性评估阶段。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "叙利亚开放外资全资持股并提供税收豁免",
+      "url": "https://sana.sy/en/investment/2370568/",
+      "source": "SANA 经济",
+      "summary": "叙利亚在科威特投资论坛上推介投资机会，提出允许外资全资持股并提供税收豁免，科威特企业表达投资意向。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "Namaa 计划将投资组合规模翻倍并扩大在叙业务",
+      "url": "https://sana.sy/en/economic/2370373/",
+      "source": "SANA 经济",
+      "summary": "投资机构 Namaa 宣布计划将投资组合规模翻倍，并扩大在叙利亚的业务布局，重点考察重建相关行业与本地合作机会。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚重建后重开阿拉里达边境口岸",
+      "url": "https://sana.sy/en/economic/2370270/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与黎巴嫩交界的阿拉里达口岸在完成重建后重新开放，将承担货物与人员通行，有助于缓解双边贸易的陆路运输瓶颈。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚放开鱼类进口以平抑冬季价格",
+      "url": "https://sana.sy/en/economic/2370371/",
+      "source": "SANA 经济",
+      "summary": "受冬季供应短缺影响本地鱼价上涨，叙利亚决定允许鱼类进口，以增加市场供应并缓解价格压力，具体配额与监管细则尚未披露。",
+      "importance": 5
+    },
+    {
+      "title": "大马士革证交所单日成交 3.32 万美元 共 193 笔",
+      "url": "https://sana.sy/en/economic/2370302/",
+      "source": "SANA 经济",
+      "summary": "大马士革证券交易所当日通过 193 笔交易录得约 3.32 万美元成交额，显示市场流动性与上市公司规模仍然有限。",
+      "importance": 5
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "波兰恢复与叙利亚外交关系 副总理访问大马士革",
+      "url": "https://levant24.com/en/article/poland-restores-diplomatic-relations-with-syria",
+      "source": "Levant24",
+      "summary": "波兰副总理兼外长西科尔斯基 12 月 20 日访问大马士革，宣布恢复与叙利亚的外交关系，被视为欧洲国家逐步恢复对叙官方接触的又一进展。",
+      "importance": 8
+    },
+    {
+      "title": "爱沙尼亚设驻叙名誉领事馆 讨论解除欧盟剩余制裁",
+      "url": "https://sana.sy/en/syria/2370591/",
+      "source": "SANA 主站",
+      "summary": "爱沙尼亚在大马士革开设自叙利亚政治变动以来首个名誉领事馆，两国外长会谈并讨论推动解除欧盟对叙剩余制裁。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "以色列在库奈特拉军事行动与工事扩建持续",
+      "url": "https://syriadirect.org/israeli-military-escalation-quneitra/",
+      "source": "Syria Direct",
+      "summary": "报道称以方领导层更替后，库奈特拉居民仍面临军事行动加强、防御工事扩建与农田通行受限，南部叙利亚人的日常处境未见实质改善。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "重建叙事的重心正从外交承认转向制度与资本落地，口岸重开、漫游降费这类小切口协议，比宏大承诺更能检验实际进展。",
+  "keywords": [
+    "叙利亚重建",
+    "外资准入",
+    "大马士革证交所",
+    "数据漫游",
+    "欧盟制裁",
+    "库奈特拉",
+    "边境口岸"
+  ]
+}
