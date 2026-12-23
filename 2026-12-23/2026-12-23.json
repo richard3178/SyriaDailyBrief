@@ -1,0 +1,105 @@
+{
+  "hero_headline": "叙利亚主权基金与Zain签约15亿美元建5G网络",
+  "daily_overview": "12月22日资讯聚焦叙利亚重建与开放。技术侧，主权基金与Zain签署约15亿美元协议组建Zain Syria并扩建5G，使其成为该国第二家移动运营商；央行向沙特Barq发放电子支付牌照，英国将Syriatel移出制裁名单。财经侧，欧洲复兴开发银行初步通过叙入会申请，货币替换覆盖约98%的货币供应，中部至地中海输油管道恢复运行，科威特、中国等伙伴推进投资与交通对接。时政侧，大马士革修订反恐立法并扩大对美安全协作，叙黎阿里达口岸复通。",
+  "tech_briefs": [
+    {
+      "title": "叙利亚主权基金与Zain签约15亿美元建5G网络",
+      "url": "https://sana.sy/en/syria/2370835/",
+      "source": "SANA 经济",
+      "summary": "叙利亚主权基金与Zain签署约15亿美元协议，成立Zain Syria并扩建5G网络；另一报道称该公司将作为叙利亚第二家移动运营商开展运营。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "叙央行向沙特Barq发放电子支付牌照",
+      "url": "https://sana.sy/en/syria/2370779/",
+      "source": "SANA 经济",
+      "summary": "叙利亚央行批准沙特公司Barq开展电子支付业务，这是该国支付服务领域引入外资运营商的又一步，具体业务范围与上线时间尚未披露。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚与爱沙尼亚拟共建数字转型框架",
+      "url": "https://sana.sy/en/syria/2370692/",
+      "source": "SANA 时政",
+      "summary": "叙利亚与爱沙尼亚拟在电子政务、数字身份等方向建立合作框架；爱沙尼亚方面同时表示有三家企业计划进入叙利亚市场。（多家报道）",
+      "importance": 6
+    },
+    {
+      "title": "英国将Syriatel移出制裁名单并解除资产冻结",
+      "url": "https://sana.sy/en/politics/2370847/",
+      "source": "SANA 主站",
+      "summary": "英国宣布将叙利亚移动运营商Syriatel从制裁名单中移除，并解除相关资产冻结，为其恢复国际业务往来与设备采购提供空间。",
+      "importance": 6
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "欧洲复兴开发银行初步通过叙利亚入会申请",
+      "url": "https://sana.sy/en/economic/2370767/",
+      "source": "SANA 经济",
+      "summary": "欧洲复兴开发银行批准叙利亚入会申请的第一阶段，叙财政部表示欢迎，后续仍需完成剩余程序方可取得成员资格。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "叙利亚货币替换已覆盖约98%的货币供应",
+      "url": "https://sana.sy/en/economic/2370608/",
+      "source": "SANA 经济",
+      "summary": "叙利亚官方表示，新旧货币替换工作已覆盖约98%的货币供应量，其余部分继续推进，目标是统一流通中的纸币体系。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚修复中部至地中海沿岸关键输油管道",
+      "url": "https://sana.sy/en/economic/2370629/",
+      "source": "SANA 经济",
+      "summary": "叙利亚完成连接中部产区与地中海沿岸的一条关键输油管道修复，官方称此举将提升原油输送与炼厂供应能力。",
+      "importance": 7
+    },
+    {
+      "title": "大马士革与北京商讨城市发展与交通合作",
+      "url": "https://sana.sy/en/syria/2370762/",
+      "source": "SANA 时政",
+      "summary": "叙利亚与中国方面就城市开发、公共交通等领域合作展开磋商，双方寻求在重建阶段扩大基础设施项目对接。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚与科威特探讨联合投资合作项目",
+      "url": "https://sana.sy/en/investment/2370743/",
+      "source": "SANA 投资",
+      "summary": "叙利亚与科威特就联合投资倡议举行会谈，双方讨论在重建相关领域开展项目合作的可行路径，未公布具体金额。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "叙利亚修订反恐立法并扩大对美安全合作",
+      "url": "https://levant24.com/en/article/syria-reforms-counterterrorism-laws-as-us-security-cooperation-expands",
+      "source": "Levant24",
+      "summary": "叙利亚推进国内反恐立法修订，同时扩大与美国的安全协作；叙国防部长在大马士革会见美军少将兰伯特，磋商涉及反恐与情报合作。",
+      "importance": 7
+    },
+    {
+      "title": "叙黎阿里达边境口岸完成修复后重新开放",
+      "url": "https://levant24.com/en/article/syria-lebanon-arida-border-crossing-reopens-after-rehabilitation",
+      "source": "Levant24",
+      "summary": "叙利亚与黎巴嫩之间的阿里达口岸在完成桥梁及配套设施修复后，于12月20日重新开放，恢复两国间客货通行。",
+      "importance": 6
+    },
+    {
+      "title": "叙司法部长与联合国机构磋商过渡司法",
+      "url": "https://sana.sy/en/syria/2370704/",
+      "source": "SANA 时政",
+      "summary": "叙利亚司法部长与联合国叙利亚问题国际公正独立机制负责人举行会谈，讨论过渡司法与追责机制的推进方式。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "多条线索指向同一方向：制裁松绑与外资进入正在同步推进，但牌照、入会申请等多为阶段性进展，落地节奏仍待观察。",
+  "keywords": [
+    "叙利亚重建",
+    "Zain Syria",
+    "5G",
+    "电子支付",
+    "欧洲复兴开发银行",
+    "货币替换",
+    "过渡司法",
+    "制裁松绑"
+  ]
+}
