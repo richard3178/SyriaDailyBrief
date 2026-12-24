@@ -1,0 +1,98 @@
+{
+  "hero_headline": "叙利亚电信市场开放，重建与外交并行推进",
+  "daily_overview": "叙利亚经济重建进入实操阶段：科威特 Zain 集团在制裁解除后筹备进入叙电信市场，移动支付机构 Sham Cash 称服务与币种安排不变；经济发展最高委员会召开会议，叙乌签署经贸合作备忘录，大马士革郊区推出面向中低收入群体的住房项目。外交上，特朗普与以色列总理艾森科特会面后，其叙利亚方案面临检验；叙俄外长在莫斯科磋商双边关系。国内方面，Saydnaya 监狱酷刑案作出死刑判决，过渡司法继续推进。",
+  "tech_briefs": [
+    {
+      "title": "Zain 在制裁解除后筹备进入叙利亚电信市场",
+      "url": "https://levant24.com/en/article/zain-enters-syrian-market-as-syriatel-sanctions-are-lifted",
+      "source": "Levant24",
+      "summary": "科威特 Zain 集团在 Syriatel 相关制裁解除后筹备进入叙利亚电信市场，当地通信业由此进入新一轮开放与竞争阶段。",
+      "importance": 7
+    },
+    {
+      "title": "Sham Cash 称服务与币种安排维持不变",
+      "url": "https://sana.sy/en/economic/2371035/",
+      "source": "SANA 经济",
+      "summary": "叙利亚移动支付机构 Sham Cash 表示，其现有服务与所支持的币种安排均未发生变更，回应外界对其运营调整的关注。",
+      "importance": 5
+    },
+    {
+      "title": "叙多个部委为工业复苏寻求国际支持",
+      "url": "https://sana.sy/en/syria/2370990/",
+      "source": "SANA 经济",
+      "summary": "叙利亚多个部委就工业复苏寻求国际支持，重点涉及生产设施、设备与产业链的恢复，官方未披露具体承诺金额。",
+      "importance": 5
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "沙拉阿主持经济发展最高委员会会议",
+      "url": "https://sana.sy/en/presidency/2371124/",
+      "source": "SANA 经济",
+      "summary": "叙利亚总统沙拉阿主持经济发展最高委员会会议，会议围绕经济重建与产业、投资政策协调展开，具体细节未公开。",
+      "importance": 8
+    },
+    {
+      "title": "叙利亚与乌克兰签署经贸合作备忘录",
+      "url": "https://sana.sy/en/economic/2371135/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与乌克兰签署谅解备忘录，拟扩大双边经济伙伴关系与贸易往来，具体合作领域与执行安排尚未公布。",
+      "importance": 7
+    },
+    {
+      "title": "外资在叙展会与土叙商务对接中寻找合作",
+      "url": "https://sana.sy/en/economic/2370943/",
+      "source": "SANA 经济",
+      "summary": "大马士革 HOST EXPO SYRIA 吸引国际企业寻找叙方伙伴，土耳其举行约 100 场叙土商务会谈，叙贸易机构与 Viola 讨论将生产线迁入。（多家报道）",
+      "importance": 6
+    },
+    {
+      "title": "大马士革郊区推出可负担住房项目",
+      "url": "https://levant24.com/en/article/nova-one-seeks-to-expand-syrias-affordable-housing-market",
+      "source": "Levant24",
+      "summary": "Nova One 在大马士革郊外 Druesha 地区开发住宅项目，瞄准当地长期存在的可负担住房缺口，试图以新增供给缓解居住成本压力。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚金价回落，国际金价等待美国通胀数据",
+      "url": "https://sana.sy/en/economic/2370973/",
+      "source": "SANA 经济",
+      "summary": "叙利亚市场黄金价格下跌，国际金价在美国通胀数据公布前维持平稳，市场关注该数据对后续利率路径的指引。",
+      "importance": 4
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "艾森科特会面后，特朗普叙利亚方案待检验",
+      "url": "https://levant24.com/en/article/trumps-syria-push-faces-test-after-eisenkot-meeting",
+      "source": "Levant24",
+      "summary": "特朗普在海湖庄园会见以色列总理艾森科特，其叙利亚政策推进面临检验，相关安排与后续进展尚未明确。",
+      "importance": 8
+    },
+    {
+      "title": "叙俄外长在莫斯科磋商双边关系",
+      "url": "https://sana.sy/en/politics/2371095/",
+      "source": "SANA 主站",
+      "summary": "叙利亚外长与俄罗斯外长在莫斯科讨论加强双边关系，叙方称会谈延续一年来的谈判，外长并出席阿拉伯-俄罗斯合作论坛。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "Saydnaya 监狱酷刑案作出死刑判决",
+      "url": "https://sana.sy/en/syria/2371088/",
+      "source": "SANA 主站",
+      "summary": "叙利亚法院就 Saydnaya 监狱酷刑案作出死刑判决，司法部长称这是抚慰受害者的一步；同期另案判处 6 年 8 个月。（多家报道）",
+      "importance": 7
+    }
+  ],
+  "editor_note": "制裁松动带来投资与开放窗口，但电信、支付与住房领域的实际成效，仍取决于安全形势与制度落地的速度。",
+  "keywords": [
+    "叙利亚重建",
+    "电信开放",
+    "Zain 集团",
+    "过渡司法",
+    "叙俄关系",
+    "外资进入",
+    "Sham Cash",
+    "住房短缺"
+  ]
+}
