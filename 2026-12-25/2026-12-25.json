@@ -1,0 +1,76 @@
+{
+  "hero_headline": "大马士革出租车爆炸致3死，多国谴责表态",
+  "daily_overview": "12月24日，大马士革梅泽赫86区出租车爆炸致3死7伤，沙特、约旦、阿联酋、埃及、土耳其等接连谴责并表态支持叙安全。外交上，叙方在莫斯科第七届阿拉伯—俄罗斯合作论坛寻求深化关系，并完成自黎巴嫩移交的64名囚犯接收。经济上，沙拉总统签署第236号法令设立农业控股公司以强化粮食安全，叙日、叙沙分别磋商投资与政府采购效率，叙土商界在大马士革对接贸易。科技领域当日无候选条目。",
+  "tech_briefs": [],
+  "finance_briefs": [
+    {
+      "title": "叙利亚设农业控股公司，提升粮食安全",
+      "url": "https://sana.sy/en/syria/2371354/",
+      "source": "SANA 经济",
+      "summary": "沙拉总统签署第236号法令设立农业控股公司；农业部长表示新公司旨在强化粮食安全与农业生产组织管理。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙沙磋商政府采购与支出效率合作",
+      "url": "https://sana.sy/en/syria/2371374/",
+      "source": "SANA 时政",
+      "summary": "叙利亚与沙特就政府采购和财政支出效率举行会谈，讨论提升公共采购透明度、交流政府机构经验的可行路径。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚与日本商谈机构与投资合作",
+      "url": "https://sana.sy/en/syria/2371424/",
+      "source": "SANA 主站",
+      "summary": "叙日双方就加强机构间合作与投资往来交换意见，日方另与叙方讨论扫雷和灾害管理领域协作。",
+      "importance": 6
+    },
+    {
+      "title": "叙土商界在大马士革对接贸易投资",
+      "url": "https://sana.sy/en/economic/2371260/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与土耳其工商界代表在叙首都会谈，围绕扩大双边贸易、便利投资与通关流程交换意见。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚红甜菜产量达全国需求三分之一",
+      "url": "https://sana.sy/en/economic/2371339/",
+      "source": "SANA 经济",
+      "summary": "报道称叙利亚红甜菜产量目前满足国内约三分之一需求，业内认为仍有扩大种植与出口的空间。",
+      "importance": 4
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "大马士革出租车爆炸致3死，多国谴责",
+      "url": "https://levant24.com/en/article/taxi-explosion-kills-three-in-damascus-neighborhood",
+      "source": "Levant24",
+      "summary": "12月24日大马士革梅泽赫86区一辆出租车发生爆炸，造成3人死亡、7人受伤，其中1人伤势危重；沙特、约旦、阿联酋、埃及等国相继谴责并表态支持叙安全。（多家报道）",
+      "importance": 9
+    },
+    {
+      "title": "叙方在阿拉伯—俄罗斯论坛寻求深化关系",
+      "url": "https://levant24.com/en/article/syria-seeks-stronger-ties-at-arab-russian-cooperation-forum",
+      "source": "Levant24",
+      "summary": "第七届阿拉伯—俄罗斯合作论坛部长级会议12月23日在莫斯科开幕，由俄外长拉夫罗夫等共同主持，叙方在会上寻求加强多领域关系。",
+      "importance": 6
+    },
+    {
+      "title": "土耳其呼吁制止以色列侵犯叙主权",
+      "url": "https://sana.sy/en/middle-east/2371324/",
+      "source": "SANA 主站",
+      "summary": "土方呼吁结束以色列对叙利亚主权的侵犯；另有报道指以方行动加剧地区不稳定，并使潜在安全安排更加复杂。（多家报道）",
+      "importance": 6
+    }
+  ],
+  "editor_note": "当日候选集中于叙利亚安全、外交与战后重建经济，科技类暂无条目，信息面偏窄，需结合后续报道再作判断。",
+  "keywords": [
+    "叙利亚",
+    "大马士革爆炸",
+    "农业控股公司",
+    "阿拉伯—俄罗斯合作论坛",
+    "以色列",
+    "战后重建",
+    "政府采购",
+    "粮食安全"
+  ]
+}
