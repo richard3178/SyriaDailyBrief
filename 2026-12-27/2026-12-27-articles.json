@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-27",
+  "articles": [
+    {
+      "sourceId": "sana-economy",
+      "title": "Gold prices fall by SYP 200 in Syria",
+      "url": "https://sana.sy/en/economic/2371679/",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 经济",
+      "subcategory": "news",
+      "summary": "据SANA经济报道，叙利亚市场黄金价格下跌200叙利亚镑。报道未提及具体金价水平、计价单位及下跌原因。"
+    },
+    {
+      "sourceId": "sana-economy",
+      "title": "Syria condemns Houthi attack on Riyadh, affirms solidarity with Saudi Arabia",
+      "url": "https://sana.sy/en/politics/2371769/",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 经济",
+      "subcategory": "world",
+      "summary": "叙利亚谴责胡塞武装对沙特首都利雅得发动的袭击，并重申与沙特阿拉伯站在一起的立场。"
+    },
+    {
+      "sourceId": "sana-economy",
+      "title": "Syria arrests 874 ISIS militants, thwarts 216 plots in 10 months",
+      "url": "https://sana.sy/en/syria/2371747/",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 经济",
+      "subcategory": "world",
+      "summary": "叙利亚方面表示，在10个月内共逮捕874名「伊斯兰国」武装分子，并挫败216起相关袭击图谋。"
+    },
+    {
+      "sourceId": "levant24",
+      "title": "Eisenkot's Syria Strategy",
+      "url": "https://levant24.com/en/article/eisenkots-syria-strategy",
+      "excerpt": "Will Gadi Eisenkot, Israel's new prime minister, change Israel’s strategy in Syria? Damascus wants a return to the 1974 disengagement agreement, while Eisenkot…",
+      "publishedAt": "2026-12-26T23:24:00.000Z",
+      "category": "politics",
+      "source": "Levant24",
+      "subcategory": "world",
+      "summary": "以色列新任总理加迪·艾森科特是否将调整以色列对叙利亚的战略受到关注。大马士革方面希望恢复1974年脱离接触协议，相关走向仍待观察。"
+    },
+    {
+      "sourceId": "levant24",
+      "title": "Japan and Syria Seek Deeper Ties Through Cooperation",
+      "url": "https://levant24.com/en/article/japan-and-syria-seek-deeper-ties-through-cooperation",
+      "excerpt": "Parliamentary Vice-Minister for Foreign Affairs Ozora visited Syria where he paid courtesy calls on and held meetings with ministerial-level officials.…",
+      "publishedAt": "2026-12-26T17:17:00.000Z",
+      "category": "politics",
+      "source": "Levant24",
+      "subcategory": "world",
+      "summary": "日本外务省议会副大臣大空访问叙利亚，并与叙利亚部长级官员举行会谈、进行礼节性拜访，双方寻求通过合作深化关系。"
+    },
+    {
+      "sourceId": "levant24",
+      "title": "Syria Arrests Former Deputy Defense Minister Talal Tlass and Son",
+      "url": "https://levant24.com/en/article/syria-arrests-former-deputy-defense-minister-talal-tlass-and-son",
+      "excerpt": "Syrian Internal Security Forces (ISF) arrested former Deputy Defense Minister Maj. Gen. Talal Mustafa Tlass and his son, Col. Mustafa Talal Tlass, in Damascus,…",
+      "publishedAt": "2026-12-26T17:16:00.000Z",
+      "category": "politics",
+      "source": "Levant24",
+      "subcategory": "world",
+      "summary": "叙利亚内部安全部队在大马士革逮捕前副国防部长塔拉勒·穆斯塔法·塔拉斯少将及其子穆斯塔法·塔拉勒·塔拉斯上校。"
+    },
+    {
+      "sourceId": "levant24",
+      "title": "Israeli Incursions Continue Despite Pressure for Syrian Withdrawal",
+      "url": "https://levant24.com/en/article/israeli-incursions-continue-despite-pressure-for-syrian-withdrawal",
+      "excerpt": "Despite renewed diplomatic engagement, pressure from Washington and growing international scrutiny, Israel’s occupation of southern Syria continues to be…",
+      "publishedAt": "2026-12-26T17:07:00.000Z",
+      "category": "politics",
+      "source": "Levant24",
+      "subcategory": "world",
+      "summary": "尽管外交接触重启、华盛顿施压以及国际社会关注升温，以色列对叙利亚南部的占领仍在持续。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "“Syria Without Camps” includes construction and rehabilitation of 40 schools",
+      "url": "https://sana.sy/en/syria/2371743/",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 主站",
+      "subcategory": "investment",
+      "summary": "「无营地叙利亚」计划涵盖40所学校的建设与修复工程，重点推进相关地区教育基础设施恢复。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "41 fires in several provinces across Syria, one person injured",
+      "url": "https://sana.sy/en/syria/2371734/",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚多个省份共发生41起火灾，造成1人受伤。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "M4 reopening to boost transport and trade between coastal and northern provinces",
+      "url": "https://sana.sy/en/syria/2371719/",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 主站",
+      "subcategory": "investment",
+      "summary": "M4公路重新开放，预计将促进沿海省份与北部省份之间的交通运输和贸易往来。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Two major drug traffickers arrested in Damascus countryside",
+      "url": "https://sana.sy/en/syria/2371687/",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚在大马士革农村地区逮捕两名主要毒品贩运人员。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Vatican ambassador to Syria: Christmas promotes amity and peace",
+      "url": "https://sana.sy/en/syria/2371651/",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "梵蒂冈驻叙利亚大使表示，圣诞节有助于促进友善与和平。"
+    }
+  ]
+}
