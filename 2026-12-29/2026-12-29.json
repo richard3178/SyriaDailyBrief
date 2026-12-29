@@ -1,0 +1,98 @@
+{
+  "hero_headline": "叙埃签署三项经贸协议，大马士革机场新航站楼将试运行",
+  "daily_overview": "12月28日的叙利亚资讯主线是叙埃关系全面升温：两国签署三项经贸协议、筹建联合商会，三家航空公司每周运营25班航班，沙拉总统会见埃及外长，外长层面还就尼罗河水权等地区议题表态。经济面，2026年前九月入境游客突破620万人次、同比增长118%，政府同步推出十年住房战略、就业门户与机场2号航站楼试运行，并与海合会商讨对接产品标准。安全与外交上，以军在叙南部加强行动，叙外长称距加入「亚伯拉罕协议」仍远，边境管控与地区阵营选择仍是变数。",
+  "tech_briefs": [
+    {
+      "title": "叙利亚上线政府就业门户，挂出逾3.5万个岗位",
+      "url": "https://sana.sy/en/syria/2372264/",
+      "source": "SANA 主站",
+      "summary": "叙利亚政府推出线上职位平台，集中发布超过3.5万个空缺岗位，求职者可通过统一入口查询和申请，被视为公共部门招聘流程数字化的起步动作。",
+      "importance": 6
+    },
+    {
+      "title": "大马士革国际机场2号航站楼1月11日试运行",
+      "url": "https://sana.sy/en/syria/2372216/",
+      "source": "SANA 经济",
+      "summary": "大马士革国际机场宣布2号航站楼将于1月11日以试运行方式启用。此前叙埃之间已有三家航空公司运营每周25班航班，对外航线恢复正使机场吞吐能力承压。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚拟定十年住房战略，扩大可负担住房供给",
+      "url": "https://sana.sy/en/syria/2372197/",
+      "source": "SANA 时政",
+      "summary": "叙利亚方面起草一项为期十年的住房战略，重点扩大可负担住房供给，为较大规模的住房建设与融资安排确定框架，具体资金渠道与开工规模尚未公布。",
+      "importance": 6
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "叙埃签署三项经贸协议并筹建联合商会",
+      "url": "https://sana.sy/en/economic/2372288/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与埃及签署三项协议，以加强经济、贸易和投资往来；双方并在大马士革商务论坛上决定设立联合商会，叙企业界正为重建寻求埃及合作方。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "三家航空公司运营叙埃航线，每周25班",
+      "url": "https://sana.sy/en/syria/2372244/",
+      "source": "SANA 主站",
+      "summary": "目前共有三家航空公司执飞叙利亚与埃及之间的航线，每周合计25班，人员与商务往来随两国关系回暖明显加密。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚2026年前九月入境游客同比增118%",
+      "url": "https://levant24.com/en/article/syria-tourism-growth-accelerates-as-visitor-numbers-surge-in-2026",
+      "source": "Levant24",
+      "summary": "据Levant24报道，2026年前九个月叙利亚接待游客超过620万人次，较去年同期增长118%，旅游业回升被视为外汇收入与就业的潜在支点。",
+      "importance": 6
+    },
+    {
+      "title": "叙利亚与海合会商讨统一产品标准以降低贸易门槛",
+      "url": "https://sana.sy/en/economic/2372058/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与海湾合作委员会就对接产品标准展开磋商，目标在于减少重复检验和合规成本，便利叙利亚商品进入海湾市场。",
+      "importance": 6
+    },
+    {
+      "title": "大马士革门重建初步方案公开展出",
+      "url": "https://levant24.com/en/article/damascus-gate-vision-unveiled-as-government-pledges-owner-support",
+      "source": "Levant24",
+      "summary": "大马士革省政府12月27日举办展览，公布大马士革门重建项目的初步设想，并承诺为原有产权人提供支持；项目范围与实施时间表仍待细化。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "叙埃政治关系升温，沙拉会见埃及外长",
+      "url": "https://sana.sy/en/presidency/2372200/",
+      "source": "SANA 时政",
+      "summary": "叙利亚总统沙拉会见到访的埃及外长，双方商定把外交回暖转化为具体合作；叙外长称埃及安全是叙利亚安全的一部分，叙方并表态支持埃及尼罗河水权与苏丹统一。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "以军在叙利亚南部加强军事行动",
+      "url": "https://levant24.com/en/article/israeli-forces-intensify-operations-in-southern-syria",
+      "source": "Levant24",
+      "summary": "据Levant24报道，以色列军队在叙利亚南部加强行动，报道所配画面显示戈兰高地边境沿线的以军车辆，叙以边境地区紧张态势延续。",
+      "importance": 7
+    },
+    {
+      "title": "叙外长：距加入「亚伯拉罕协议」仍远",
+      "url": "https://sana.sy/en/politics/2372130/",
+      "source": "SANA 时政",
+      "summary": "叙利亚外长公开表示，叙利亚距离加入「亚伯拉罕协议」仍然遥远，相关立场没有变化，此番表态回应了外界对叙以关系走向的猜测。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "当日消息多来自叙利亚官方通讯社与地区媒体，叙埃走近的成色有待协议落地、航班与客流数据检验，重建资金来源仍是关键观察点。",
+  "keywords": [
+    "叙埃关系",
+    "经贸协议",
+    "叙利亚重建",
+    "大马士革机场",
+    "旅游复苏",
+    "以色列南部",
+    "亚伯拉罕协议",
+    "产品标准"
+  ]
+}
