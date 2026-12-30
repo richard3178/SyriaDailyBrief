@@ -1,0 +1,76 @@
+{
+  "hero_headline": "叙利亚央行启动对接国际银行标准改革",
+  "daily_overview": "当日资讯集中于叙利亚的经济重建与对外关系。财经方面，叙利亚央行启动法律战略以对接国际银行标准，M4公路卡萨特尔桥重开恢复关键贸易通道，超过1.5万套受损住房完成评估但仍在等待资金，叙阿（阿尔及利亚）寻求扩大贸易投资。时政方面，埃及外长率高级别代表团访叙，双方承诺深化经济合作；叙方称正重获国际地位、经济列为下一优先；2026年已开展近四千次排雷作业并挫败逾千次非法越境。当日候选资讯中无科技类条目。",
+  "tech_briefs": [],
+  "finance_briefs": [
+    {
+      "title": "叙央行启动法律战略对接国际银行标准",
+      "url": "https://sana.sy/en/economic/2372520/",
+      "source": "SANA 经济",
+      "summary": "叙利亚中央银行宣布启动一项法律战略，目标是使本国银行业监管与合规体系对接国际标准，为恢复跨境金融往来与外部融资创造条件。",
+      "importance": 8
+    },
+    {
+      "title": "M4公路卡萨特尔桥重开恢复关键贸易通道",
+      "url": "https://levant24.com/en/article/syria-is-rebuilding-its-trade-routes",
+      "source": "Levant24",
+      "summary": "卡萨特尔桥于周六重新开放，结束了叙利亚M4公路上长达6公里的绕行，通行时间从约30分钟缩短至3分钟，这条连接东西的关键贸易路线得以恢复。",
+      "importance": 7
+    },
+    {
+      "title": "超1.5万套受损住房完成评估仍待资金",
+      "url": "https://sana.sy/en/syria/2372387/",
+      "source": "SANA 主站",
+      "summary": "叙利亚已完成1.5万余套受损住房的损毁评估，重建工作尚待资金到位，官方未公布具体筹资规模与时间表。",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚与阿尔及利亚商谈扩大贸易投资",
+      "url": "https://sana.sy/en/economic/2372332/",
+      "source": "SANA 经济",
+      "summary": "叙利亚与阿尔及利亚举行会谈，讨论扩大双边贸易规模与相互投资，重点涉及工业与农业领域的合作机制。",
+      "importance": 6
+    },
+    {
+      "title": "叙推气候融资水务项目应对缺水",
+      "url": "https://sana.sy/en/syria/2372343/",
+      "source": "SANA 时政",
+      "summary": "叙利亚提出一项拟由气候资金支持的水务项目，旨在缓解水资源短缺，具体融资规模与实施机构尚未披露。",
+      "importance": 6
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "埃及外长率团访叙 双方承诺深化合作",
+      "url": "https://levant24.com/en/article/syria-and-egypt-pledge-closer-ties-and-economic-cooperation",
+      "source": "Levant24",
+      "summary": "埃及外长阿卜杜拉提12月28日率高级别部长级与经济代表团抵达大马士革，双方承诺加强政治关系与经济合作。",
+      "importance": 8
+    },
+    {
+      "title": "叙利亚2026年排雷作业近4000次",
+      "url": "https://sana.sy/en/syria/2372464/",
+      "source": "SANA 主站",
+      "summary": "叙利亚紧急与灾难管理部称，2026年1月至年底共开展3968次针对地雷与战争遗留物的排雷行动。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙方称国际地位回升 经济为下一优先",
+      "url": "https://sana.sy/en/syria/2372475/",
+      "source": "SANA 主站",
+      "summary": "叙利亚官员萨布拉对SANA表示，国家正重新获得国际地位，下一阶段的优先事项是经济重建与民生改善。",
+      "importance": 7
+    }
+  ],
+  "editor_note": "当日信源高度集中于叙利亚官方媒体与单一地区媒体，议题偏重建与外交，科技类缺位，读者宜结合多源交叉核实。",
+  "keywords": [
+    "叙利亚重建",
+    "央行改革",
+    "贸易通道",
+    "住房评估",
+    "排雷行动",
+    "叙埃关系",
+    "边境管控",
+    "水安全"
+  ]
+}
