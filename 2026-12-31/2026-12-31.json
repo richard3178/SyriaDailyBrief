@@ -1,0 +1,75 @@
+{
+  "hero_headline": "叙利亚推进重建融资，南部安全与外部斡旋同步升温",
+  "daily_overview": "当日资讯集中于叙利亚重建与安全两条主线。财经方面，大马士革证券交易所录得逾500万叙镑成交、184笔交易；政府为住房与重建寻求国际融资，并推进德拉、霍姆斯瓦砾清运；金价随国际行情年度回落，旅游投资被视为制造业新机会；Fly Cham 开通代尔祖尔航线并筹备卡米什利试飞。时政方面，美方寻求重启以叙谈判，土耳其称以军行动拖累叙复苏，以军进入德拉乡村引发平民安全担忧；叙方在德拉查获逾80万粒Captagon药片。科技领域当日无相关条目。",
+  "tech_briefs": [],
+  "finance_briefs": [
+    {
+      "title": "大马士革证交所单日成交逾500万叙镑",
+      "url": "https://sana.sy/en/economic/2372687/",
+      "source": "SANA 经济",
+      "summary": "大马士革证券交易所当日共完成184笔交易，成交额超过500万叙利亚镑，显示本地市场活跃度仍处低位。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚就住房重建寻求国际融资",
+      "url": "https://sana.sy/en/syria/2372588/",
+      "source": "SANA 主站",
+      "summary": "叙方正为住房与重建项目探索国际资金来源，同时设定在德拉、霍姆斯清运100万立方米瓦砾的目标，以配合返迁与重建进度。（多家报道）",
+      "importance": 6
+    },
+    {
+      "title": "Fly Cham 筹备卡米什利试飞并开通代尔祖尔航线",
+      "url": "https://sana.sy/en/syria/2372572/",
+      "source": "SANA 时政",
+      "summary": "叙利亚民营航司 Fly Cham 筹备卡米什利试飞，同时开通代尔祖尔航线，反映国内航空连通与区域交通在逐步恢复。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚金价随国际金市年度走低回落",
+      "url": "https://sana.sy/en/economic/2372579/",
+      "source": "SANA 经济",
+      "summary": "受国际金价年度下跌影响，叙利亚本地黄金价格同步回落，市场关注其对居民储蓄与珠宝消费的影响。",
+      "importance": 4
+    },
+    {
+      "title": "叙利亚以旅游投资带动制造业需求",
+      "url": "https://sana.sy/en/investment/2372575/",
+      "source": "SANA 经济",
+      "summary": "叙方提出以旅游投资为切入点，为本地制造业与手工业创造订单与就业机会，试图把客流转化为产业需求。",
+      "importance": 4
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "美方推动重启以叙谈判 土方称以军行动拖累复苏",
+      "url": "https://levant24.com/en/article/us-seeks-to-revive-israel-syria-talks-amid-security-disputes",
+      "source": "Levant24",
+      "summary": "美国驻土耳其大使兼叙利亚问题特使巴拉克寻求重启以叙谈判，但安全争议未解；土耳其方面称以色列对叙攻击削弱叙复苏进程。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "以军进入德拉两村庄搜查 南部平民安全引发关切",
+      "url": "https://sana.sy/en/syria/2372696/",
+      "source": "SANA 时政",
+      "summary": "以色列部队进入德拉乡村两座村庄并搜查民宅，多家媒体报道称以军在叙南部的持续行动加剧平民安全担忧。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚在德拉查获逾80万粒 Captagon 药片",
+      "url": "https://sana.sy/en/syria/2372586/",
+      "source": "SANA 主站",
+      "summary": "叙利亚有关部门在德拉一处仓库的突击行动中查获逾80万粒 Captagon 药片，为近期规模较大的毒品查缉行动之一。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "重建融资与民航复航勾勒出经济修复节奏，但南部安全事件与外部斡旋进展，仍是决定叙利亚重建成效的关键变量。",
+  "keywords": [
+    "叙利亚重建",
+    "大马士革证交所",
+    "以叙谈判",
+    "德拉",
+    "Captagon",
+    "金价回落",
+    "Fly Cham"
+  ]
+}
