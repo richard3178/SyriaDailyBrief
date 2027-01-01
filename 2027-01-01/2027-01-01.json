@@ -1,0 +1,98 @@
+{
+  "hero_headline": "叙利亚推关税豁免与重建磋商，多国谴责以军行动",
+  "daily_overview": "叙利亚过渡政府年末在经济与重建上密集行动：豁免工业生产线、机械及拖拉机等农机进口关税，向农户提供无息贷款提振小麦生产，设立初始资本2000万美元的石油公司；大马士革门重建进入部长级磋商，蒂什林热电厂恢复发电，Sham Cash 接近获得电子支付牌照。沙特、约旦、埃及、土耳其及阿拉伯联盟等相继谴责以色列在德拉与库奈特拉乡村的军事行动；叙情报部门在南部逮捕一名ISIS头目，并与黎巴嫩磋商放宽入境限制。",
+  "tech_briefs": [
+    {
+      "title": "Sham Cash 接近获得电子支付牌照",
+      "url": "https://sana.sy/en/economic/2372809/",
+      "source": "SANA 经济",
+      "summary": "叙利亚电子支付机构 Sham Cash 向取得电子支付牌照迈进一步，此举被视为当地金融体系数字化、替代现金结算进程的一部分，发牌条件与时间表尚未公布。",
+      "importance": 6
+    },
+    {
+      "title": "蒂什林热电厂恢复发电",
+      "url": "https://levant24.com/en/article/tishreen-power-station-resumes-electricity-generation",
+      "source": "Levant24",
+      "summary": "位于东古塔瓦迪拉比地区的蒂什林热电厂恢复发电。该电站是叙利亚最重要的发电设施之一，重启有助于缓解大马士革周边及农村地区的供电紧张。",
+      "importance": 6
+    },
+    {
+      "title": "大马士革门重建项目进入部长级磋商",
+      "url": "https://sana.sy/en/syria/2372889/",
+      "source": "SANA 主站",
+      "summary": "总统沙拉与多名部长讨论「大马士革门」重建项目的规划与实施；另有报道指出，乔巴尔、卡本等街区居民返乡仍遥遥无期，安置与补偿安排尚不明确。（多家报道）",
+      "importance": 6
+    }
+  ],
+  "finance_briefs": [
+    {
+      "title": "叙利亚豁免工业设备与农机进口关税",
+      "url": "https://sana.sy/en/economic/2372858/",
+      "source": "SANA 经济",
+      "summary": "总统沙拉签署法令，工业生产线与机械设备不再缴纳进口关税，拖拉机、收割机等农业机械同样获豁免，旨在降低生产与耕作成本、推动工农业复产。（多家报道）",
+      "importance": 7
+    },
+    {
+      "title": "叙利亚向农户提供无息贷款提振小麦生产",
+      "url": "https://sana.sy/en/economic/2372833/",
+      "source": "SANA 经济",
+      "summary": "叙利亚政府宣布向农户提供无息贷款，用于扩大小麦种植与生产投入，目标是提升国内粮食自给水平，缓解长期存在的面粉与粮食供应压力。",
+      "importance": 6
+    },
+    {
+      "title": "法令明确叙利亚石油公司规则 初始资本2000万美元",
+      "url": "https://sana.sy/en/presidency/2372819/",
+      "source": "SANA 时政",
+      "summary": "总统令就叙利亚石油公司的组织架构与运营规则作出规定，设定初始资本为2000万美元，为战后油气部门重组与对外合作建立法律框架。",
+      "importance": 7
+    },
+    {
+      "title": "叙沙工业区瞄准全球手工艺品市场",
+      "url": "https://levant24.com/en/article/syrian-saudi-industrial-zone-targets-global-handicraft-markets",
+      "source": "Levant24",
+      "summary": "叙利亚工业与内贸部长会见沙特 Samaya 公司代表，评估在叙沙工业区布局手工艺品生产、面向全球市场出口的设想，涉及投资规模与产能安排。",
+      "importance": 5
+    },
+    {
+      "title": "叙利亚本地金价每克上涨100叙镑",
+      "url": "https://sana.sy/en/economic/2372786/",
+      "source": "SANA 经济",
+      "summary": "叙利亚本地市场黄金价格每克上涨100叙镑，反映在本币汇率与通胀压力下，居民对硬资产与保值工具的需求上升。",
+      "importance": 5
+    }
+  ],
+  "politics_briefs": [
+    {
+      "title": "多国谴责以色列在叙南部军事行动",
+      "url": "https://sana.sy/en/syria/2372868/",
+      "source": "SANA 主站",
+      "summary": "沙特、约旦、埃及、也门、科威特、土耳其以及阿拉伯议会和阿盟相继谴责以色列对德拉与库奈特拉乡村的军事行动，要求追责并撤军；当地居民称入侵造成房屋受损与恐慌。（多家报道）",
+      "importance": 8
+    },
+    {
+      "title": "叙情报部门在南部逮捕一名ISIS头目",
+      "url": "https://levant24.com/en/article/syrian-intelligence-arrests-prominent-isis-leader-in-southern-syria",
+      "source": "Levant24",
+      "summary": "叙利亚情报与内部安全部门在南部地区逮捕一名ISIS重要头目，官方称此次行动属于持续性反恐清查的一部分，具体身份与落网细节未完全披露。",
+      "importance": 7
+    },
+    {
+      "title": "叙黎商讨地区局势与放宽叙公民入境限制",
+      "url": "https://sana.sy/en/syria/2372880/",
+      "source": "SANA 主站",
+      "summary": "叙利亚与黎巴嫩官员就地区局势发展交换意见，并磋商放宽对叙利亚公民的入境限制、便利人员往来与边境通行的具体安排。",
+      "importance": 6
+    }
+  ],
+  "editor_note": "当日新闻高度集中于叙利亚战后经济重启：关税豁免与无息贷款指向农业和工业修复，但重建项目能否真正惠及返乡居民仍待观察。",
+  "keywords": [
+    "叙利亚重建",
+    "关税豁免",
+    "大马士革门",
+    "电子支付",
+    "小麦生产",
+    "以色列军事行动",
+    "ISIS",
+    "电力恢复"
+  ]
+}
