@@ -1,0 +1,116 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "sourceId": "sana-economy",
+      "title": "Zain takes over MTN Syria’s network serving more than 6 million subscribers",
+      "url": "https://sana.sy/en/economic/2372974/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 经济",
+      "subcategory": "investment",
+      "summary": "Zain 接管 MTN 在叙利亚的通信网络，该网络服务超过 600 万订户。报道没有提到交易金额或股权结构等细节。"
+    },
+    {
+      "sourceId": "levant24",
+      "title": "Syria's 2027 Targets: 10 Official Goals to Watch",
+      "url": "https://levant24.com/en/article/syrias-2027-targets-10-official-goals-to-watch",
+      "excerpt": "Can Syria close every displacement camp and more than double its oil production in 2027? As the new year begins, we’re tracking 10 of Syria’s official targets.",
+      "publishedAt": "2027-01-01T12:25:00.000Z",
+      "category": "politics",
+      "source": "Levant24",
+      "subcategory": "world",
+      "summary": "叙利亚迈入2027年，官方设定10项年度目标，其中包括关闭所有流离失所者营地、将石油产量提高一倍以上，相关进展受到关注。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Security forces foil plot to attack New Year celebrations in Tartous",
+      "url": "https://sana.sy/en/syria/2373131/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚塔尔图斯省的安全部队挫败一起针对新年庆祝活动的袭击图谋。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Syria steps up measures as Euphrates water levels rise",
+      "url": "https://sana.sy/en/syria/2373073/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "幼发拉底河水位上涨，叙利亚方面加强相关应对措施。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Syria begins supplying 420 km of pipe to rebuild water and sewer networks",
+      "url": "https://sana.sy/en/syria/2373066/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "finance",
+      "source": "SANA 主站",
+      "subcategory": "investment",
+      "summary": "叙利亚开始供应总长 420 公里的管道，用于重建供水与污水管网，这是当地基础设施修复工程的一部分。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Syria, Jordan discuss regional developments and bilateral cooperation",
+      "url": "https://sana.sy/en/syria/2373047/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚与约旦就地区局势发展及双边合作进行讨论。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Eight injured as crews respond to 41 fires across Syria",
+      "url": "https://sana.sy/en/syria/2373034/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "叙利亚各地共发生41起火灾，救援人员前往处置，造成8人受伤。"
+    },
+    {
+      "sourceId": "sana-en",
+      "title": "Muslim World League condemns Israeli aggression in southern Syria",
+      "url": "https://sana.sy/en/syria/2372972/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 主站",
+      "subcategory": "world",
+      "summary": "穆斯林世界联盟谴责以色列在叙利亚南部的侵略行为。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Syria congratulates Sudan on 71st anniversary of independence",
+      "url": "https://sana.sy/en/politics/2373069/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world",
+      "summary": "叙利亚向苏丹致贺，祝贺苏丹独立71周年。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Landmine kills child, injures another in eastern Aleppo countryside",
+      "url": "https://sana.sy/en/syria/2372939/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world",
+      "summary": "阿勒颇东部乡村一枚地雷爆炸，造成一名儿童死亡、另一名儿童受伤。"
+    },
+    {
+      "sourceId": "sana-syria",
+      "title": "Syrians welcome 2027 with celebrations and hopes for a more stable year",
+      "url": "https://sana.sy/en/syria/2372938/",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "category": "politics",
+      "source": "SANA 时政",
+      "subcategory": "world",
+      "summary": "叙利亚民众以庆祝活动迎接2027年，并期盼新的一年局势更加稳定。"
+    }
+  ]
+}
